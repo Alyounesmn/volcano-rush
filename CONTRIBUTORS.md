@@ -9,7 +9,7 @@ Concept, design and first version of Volcano Rush, made together for the ESI sec
 | MOUHOUN Ali Younes | [@Alyounesmn](https://github.com/Alyounesmn) |
 | BACHI Adam | |
 | HAMAI Mehdi | [@Mehdi-h-m](https://github.com/Mehdi-h-m) |
-| DJOUIDER Mokhtar Anes | |
+| DJOUIDER Mokhtar Anes | [@djouider](https://github.com/djouider) |
 | DJEDDOU Moncef | |
 | OUARET Ahmed Yacine | |
 

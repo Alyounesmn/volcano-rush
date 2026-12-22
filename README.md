@@ -145,7 +145,7 @@ The team imagined Volcano Rush and built its first version together for the ESI 
 | MOUHOUN Ali Younes | [@Alyounesmn](https://github.com/Alyounesmn) |
 | BACHI Adam | |
 | HAMAI Mehdi | [@Mehdi-h-m](https://github.com/Mehdi-h-m) |
-| DJOUIDER Mokhtar Anes | |
+| DJOUIDER Mokhtar Anes | [@djouider](https://github.com/djouider) |
 | DJEDDOU Moncef | |
 | OUARET Ahmed Yacine | |
 
