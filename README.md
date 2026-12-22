@@ -171,7 +171,6 @@ This phase was developed with an AI coding assistant (Claude Code), directed and
 
 Not done yet:
 
-- [ ] Online test between two physically separate PCs (so far: several instances on one PC, including through the Internet relay)
 - [ ] A complete online match won at the summit
 - [ ] French menus
 - [ ] Text chat in online rooms

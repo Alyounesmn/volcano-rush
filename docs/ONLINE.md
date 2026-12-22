@@ -121,7 +121,7 @@ Dans les logs : `NetGame: turn N end ok: …` doit être identique sur tous les 
 | Quiz vu par un spectateur | Même question, réponse choisie et correction affichées en direct |
 | Mode local (4 joueurs, bot, 6 side quests) | Inchangé, 0 exception |
 
-Non testé : deux PC physiques différents (un seul PC disponible). Le test « Internet » fait passer deux instances du même PC par le serveur Cloudflare, en WSS sur Internet. C'est le même chemin réseau que pour deux PC distants.
+Deux PC physiques différents : testé à la main depuis, tout fonctionne. Le test « Internet » du tableau fait passer deux instances du même PC par le serveur Cloudflare, en WSS sur Internet. C'est le même chemin réseau que pour deux PC distants.
 Victoire (arrivée au sommet) : elle utilise le même mécanisme que la défaite (état `win` vérifié à chaque fin de tour). Elle n'a pas été atteinte pendant les tests, car une partie complète dure plus de 30 min.
 
 ## 6. Limites
