@@ -1,0 +1,7 @@
+public enum AbilityType
+{
+	JESTER_ABILITY = 0,
+	WITCH_ABILITY = 1,
+	KNIGHT_ABILITY = 2,
+	WEREWOLF_ABILITY = 3
+}

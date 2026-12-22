@@ -1,0 +1,6 @@
+# Code-only repository: no Git LFS needed
+* text=auto
+*.meta text eol=lf
+*.png binary
+*.jpg binary
+*.ico binary

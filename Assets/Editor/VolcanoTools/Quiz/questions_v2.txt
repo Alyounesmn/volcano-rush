@@ -1,0 +1,622 @@
+# Volcano Rush - question bank v2 (imported by Volcano Rush > Import Questions).
+# One question per line:  category | level | question | RIGHT answer | wrong | wrong | wrong
+# level: 0 = easy, 1 = medium, 2 = hard.   Answers are shuffled at import.
+# Math questions are not here: they are generated in the game (MathQuestionGenerator.cs).
+general|0|How many days are there in a leap year?|366|365|364|367
+general|0|Which is the largest ocean on Earth?|Pacific Ocean|Atlantic Ocean|Indian Ocean|Arctic Ocean
+general|0|What is the capital of Japan?|Tokyo|Kyoto|Osaka|Seoul
+general|0|How many continents are there?|7|5|6|8
+general|0|Which animal is called the "King of the Jungle"?|Lion|Tiger|Elephant|Gorilla
+general|0|What color do you get by mixing blue and yellow?|Green|Purple|Orange|Brown
+general|0|Which country is shaped like a boot?|Italy|Spain|Greece|Portugal
+general|0|What is the capital of Algeria?|Algiers|Oran|Constantine|Annaba
+general|0|How many legs does a spider have?|8|6|10|12
+general|0|In which city is the Eiffel Tower?|Paris|Rome|London|Madrid
+general|0|What do bees make?|Honey|Butter|Silk|Jam
+general|0|How many hours are there in one day?|24|12|36|48
+general|0|What is the biggest desert in Africa?|Sahara|Kalahari|Namib|Gobi
+general|0|What is the main language spoken in Brazil?|Portuguese|Spanish|French|English
+general|0|How many minutes are there in one hour?|60|100|30|90
+general|1|Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo|Raphael|Pablo Picasso
+general|1|What is the capital of Canada?|Ottawa|Toronto|Vancouver|Montreal
+general|1|In which year did humans first walk on the Moon?|1969|1959|1972|1981
+general|1|What is the smallest country in the world?|Vatican City|Monaco|Malta|San Marino
+general|1|What is the currency of Japan?|Yen|Won|Yuan|Ringgit
+general|1|Which African country has the most people?|Nigeria|Egypt|Ethiopia|Algeria
+general|1|What is the largest country in Africa by area?|Algeria|Sudan|Nigeria|Egypt
+general|1|Who wrote "Romeo and Juliet"?|William Shakespeare|Charles Dickens|Victor Hugo|Mark Twain
+general|1|What is the highest mountain in the world?|Mount Everest|K2|Kilimanjaro|Mont Blanc
+general|1|What is the capital of Australia?|Canberra|Sydney|Melbourne|Perth
+general|1|Which ancient wonder is still standing today?|Great Pyramid of Giza|Colossus of Rhodes|Lighthouse of Alexandria|Hanging Gardens of Babylon
+general|1|Which city is nicknamed "the Big Apple"?|New York|Los Angeles|Chicago|Boston
+general|1|What is the largest island in the world?|Greenland|Madagascar|Borneo|Iceland
+general|1|In which country are the Roman ruins of Timgad?|Algeria|Tunisia|Morocco|Libya
+general|1|Which language has the most native speakers?|Mandarin Chinese|English|Spanish|Hindi
+general|2|What is the capital of Turkey?|Ankara|Istanbul|Izmir|Antalya
+general|2|Which country has the most time zones (with its overseas lands)?|France|Russia|USA|China
+general|2|What is the deepest lake in the world?|Lake Baikal|Lake Tanganyika|Lake Superior|Lake Victoria
+general|2|Which country gave the Statue of Liberty to the USA?|France|United Kingdom|Spain|Italy
+general|2|Which city was the capital of Japan before Tokyo?|Kyoto|Osaka|Nara|Hiroshima
+general|2|Which strait separates Europe and Africa?|Strait of Gibraltar|Bosphorus|Strait of Hormuz|Strait of Malacca
+general|2|How many countries are members of the United Nations?|193|180|201|175
+general|2|Who was the first woman to win a Nobel Prize?|Marie Curie|Rosalind Franklin|Ada Lovelace|Florence Nightingale
+general|2|Which mountains are the border between Europe and Asia?|Ural Mountains|Alps|Himalayas|Carpathians
+general|2|In which country is Machu Picchu?|Peru|Mexico|Bolivia|Chile
+general|2|What is the capital of New Zealand?|Wellington|Auckland|Christchurch|Queenstown
+general|2|Who built the Colosseum in Rome?|The Romans|The Greeks|The Ottomans|The Persians
+general|2|Which Algerian city is called "the city of bridges"?|Constantine|Oran|Tlemcen|Bejaia
+general|2|Which African country was never a colony (only briefly occupied by Italy)?|Ethiopia|Kenya|Ghana|Morocco
+general|2|What is the capital of Egypt?|Cairo|Alexandria|Luxor|Giza
+science|0|Which gas do plants take from the air?|Carbon dioxide|Oxygen|Nitrogen|Helium
+science|0|What is H2O?|Water|Salt|Oxygen|Sugar
+science|0|Which planet is known as the Red Planet?|Mars|Venus|Jupiter|Saturn
+science|0|What is the closest star to the Earth?|The Sun|Sirius|Polaris|Alpha Centauri
+science|0|How many planets are there in our Solar System?|8|7|9|10
+science|0|Which organ pumps the blood in your body?|Heart|Lungs|Liver|Brain
+science|0|At what temperature does water boil at sea level?|100 degrees Celsius|50 degrees Celsius|90 degrees Celsius|212 degrees Celsius
+science|0|Which force pulls things down to the ground?|Gravity|Magnetism|Friction|Wind
+science|0|Which organs do we breathe with?|Lungs|Stomach|Kidneys|Heart
+science|0|What is the biggest planet in our Solar System?|Jupiter|Saturn|Earth|Neptune
+science|0|Which of these animals is a mammal?|Dolphin|Shark|Salmon|Octopus
+science|0|What does a caterpillar turn into?|A butterfly|A bee|A beetle|A spider
+science|0|What is the hardest natural material?|Diamond|Gold|Iron|Glass
+science|0|What does the Moon turn around?|The Earth|The Sun|Mars|Jupiter
+science|0|What do we use our nose for?|Smelling|Tasting|Hearing|Seeing
+science|1|What is the chemical symbol of gold?|Au|Ag|Go|Gd
+science|1|About how fast does light travel?|300,000 km per second|3,000 km per second|30,000 km per second|3 million km per second
+science|1|How many bones does an adult human have?|206|186|226|306
+science|1|Which planet has the most famous rings?|Saturn|Jupiter|Uranus|Neptune
+science|1|What is the unit of force?|Newton|Joule|Watt|Pascal
+science|1|Which blood cells fight infections?|White blood cells|Red blood cells|Platelets|Plasma
+science|1|Which gas makes up most of the air?|Nitrogen|Oxygen|Carbon dioxide|Argon
+science|1|Where is most of a cell's DNA kept?|In the nucleus|In the membrane|In the ribosomes|In the cytoplasm
+science|1|What kind of animal is a frog?|Amphibian|Reptile|Mammal|Fish
+science|1|Which vitamin does your skin make in sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12
+science|1|What is the center of an atom called?|Nucleus|Electron|Shell|Orbit
+science|1|At what temperature does water freeze in Fahrenheit?|32 degrees|0 degrees|100 degrees|-32 degrees
+science|1|Which organs clean the blood and make urine?|Kidneys|Liver|Lungs|Pancreas
+science|1|Which planet is the closest to the Sun?|Mercury|Venus|Mars|Earth
+science|1|What is the chemical formula of table salt?|NaCl|KCl|NaOH|CaCO3
+science|2|Which part of the cell is called its "powerhouse"?|Mitochondria|Ribosome|Golgi apparatus|Nucleus
+science|2|What is the most common element in the universe?|Hydrogen|Helium|Oxygen|Carbon
+science|2|Who created the theory of general relativity?|Albert Einstein|Isaac Newton|Niels Bohr|Galileo Galilei
+science|2|What is the pH of pure water at 25 degrees Celsius?|7|1|5|14
+science|2|Which particle has a negative charge?|Electron|Proton|Neutron|Photon
+science|2|What is the largest organ of the human body?|Skin|Liver|Brain|Lungs
+science|2|How long does sunlight take to reach the Earth?|About 8 minutes|About 8 seconds|About 1 hour|About 1 day
+science|2|What is absolute zero in degrees Celsius?|-273.15|-100|0|-459.67
+science|2|Who discovered penicillin?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch
+science|2|What is the chemical symbol of iron?|Fe|Ir|In|I
+science|2|Which planet spins lying on its side?|Uranus|Neptune|Saturn|Venus
+science|2|What is the shape of DNA?|A double helix|A single ring|A cube|A flat sheet
+science|2|Which law says "every action has an equal and opposite reaction"?|Newton's third law|Newton's first law|Ohm's law|Boyle's law
+science|2|What is the unit of electrical resistance?|Ohm|Volt|Ampere|Watt
+science|2|How many chromosomes does a human cell normally have?|46|23|44|48
+sports|0|How many players does a football (soccer) team have on the field?|11|9|10|12
+sports|0|In which sport do you score a "try"?|Rugby|Football|Tennis|Basketball
+sports|0|How many rings are on the Olympic flag?|5|4|6|7
+sports|0|Which sport uses a shuttlecock?|Badminton|Tennis|Squash|Volleyball
+sports|0|How long is a normal football (soccer) match?|90 minutes|60 minutes|80 minutes|120 minutes
+sports|0|In basketball, how many points is a shot from behind the long line?|3|2|4|1
+sports|0|Which sport is played at Wimbledon?|Tennis|Golf|Cricket|Polo
+sports|0|Which card sends a football player off the field?|Red card|Yellow card|Green card|Blue card
+sports|0|How many players of one team are on a basketball court?|5|6|7|4
+sports|0|In which sport do you do a slam dunk?|Basketball|Volleyball|Handball|Water polo
+sports|0|What is a score of zero called in tennis?|Love|Nil|Zero|Duck
+sports|0|In which country is the Tour de France?|France|Italy|Spain|Belgium
+sports|0|How many holes are in a normal round of golf?|18|9|12|24
+sports|0|In which sport do players hit a puck?|Ice hockey|Field hockey|Curling|Lacrosse
+sports|0|Which sport is called "the beautiful game"?|Football (soccer)|Basketball|Tennis|Cricket
+sports|1|Which country won the 2022 FIFA World Cup?|Argentina|France|Brazil|Croatia
+sports|1|How often are the Summer Olympic Games held?|Every 4 years|Every 2 years|Every year|Every 5 years
+sports|1|How long is a marathon?|42.195 km|40 km|21.1 km|50 km
+sports|1|Which country has won the most FIFA World Cups?|Brazil|Germany|Italy|Argentina
+sports|1|In which year did Algeria play its first FIFA World Cup?|1982|1990|1970|2010
+sports|1|How many players of one team are on a volleyball court?|6|5|7|8
+sports|1|In which sport do teams win the Stanley Cup?|Ice hockey|Baseball|American football|Basketball
+sports|1|Which team did Algeria beat in the 2019 Africa Cup of Nations final?|Senegal|Nigeria|Egypt|Tunisia
+sports|1|What is the highest score with one dart?|60|50|100|40
+sports|1|In chess, which piece only moves diagonally?|Bishop|Rook|Knight|King
+sports|1|How many sets must a man win in a Grand Slam tennis match?|3|2|4|5
+sports|1|Which country invented judo?|Japan|China|Korea|Thailand
+sports|1|Which city hosted the 2024 Summer Olympics?|Paris|Los Angeles|Tokyo|London
+sports|1|Who holds the 100 m world record?|Usain Bolt|Carl Lewis|Tyson Gay|Yohan Blake
+sports|1|How many points is a touchdown worth in American football?|6|7|3|5
+sports|2|In which city were the first modern Olympic Games held in 1896?|Athens|Paris|London|Rome
+sports|2|Which Algerian runner won the Olympic 1500 m gold in 2012?|Taoufik Makhloufi|Noureddine Morceli|Hassiba Boulmerka|Ali Saidi-Sief
+sports|2|How many squares are on a chessboard?|64|49|81|100
+sports|2|Which country has won the most Olympic gold medals in history?|United States|Soviet Union|China|Great Britain
+sports|2|In snooker, how many points is the black ball worth?|7|5|6|10
+sports|2|How long is an Olympic swimming pool?|50 m|25 m|100 m|75 m
+sports|2|Which footballer has won the most Ballon d'Or awards?|Lionel Messi|Cristiano Ronaldo|Michel Platini|Johan Cruyff
+sports|2|In golf, what is one stroke under par called?|Birdie|Eagle|Bogey|Albatross
+sports|2|How many minutes does an NBA basketball game last (without overtime)?|48|40|60|36
+sports|2|Which country hosted the first FIFA World Cup in 1930?|Uruguay|Brazil|Italy|France
+sports|2|In tennis, what is the score 40-40 called?|Deuce|Advantage|Love|Tie-break
+sports|2|Who scored Algeria's last-minute free kick against Nigeria in the 2019 AFCON semi-final?|Riyad Mahrez|Baghdad Bounedjah|Islam Slimani|Sofiane Feghouli
+sports|2|How many players of one team are on the field in rugby union?|15|13|11|12
+sports|2|Which country won the first Rugby World Cup in 1987?|New Zealand|Australia|South Africa|England
+sports|2|What is the national sport of Japan?|Sumo wrestling|Judo|Karate|Baseball
+general|0|What is the capital of France?|Paris|Lyon|Marseille|Nice
+general|0|How many days are there in a week?|7|5|6|8
+general|0|Which farm animal gives us most of our milk?|Cow|Horse|Pig|Chicken
+general|0|What color is a ripe banana?|Yellow|Blue|Red|Purple
+general|0|What do we call a baby cat?|Kitten|Puppy|Calf|Cub
+general|0|Which season comes after winter?|Spring|Summer|Autumn|Rainy season
+general|0|How many months are there in a year?|12|10|11|13
+general|0|What is the largest animal on Earth?|Blue whale|Elephant|Giraffe|Great white shark
+general|0|What is the capital of Spain?|Madrid|Barcelona|Seville|Valencia
+general|0|What is the opposite of north?|South|East|West|Up
+general|1|What is the capital of Germany?|Berlin|Munich|Frankfurt|Hamburg
+general|1|How many stars are on the flag of the USA?|50|48|52|13
+general|1|In which country do kangaroos live in the wild?|Australia|South Africa|Brazil|India
+general|1|What is the currency of Algeria?|Dinar|Euro|Dirham|Pound
+general|1|What is the name of the famous clock tower in London?|Big Ben|Eiffel Tower|Leaning Tower|CN Tower
+general|1|What is the capital of Morocco?|Rabat|Casablanca|Marrakesh|Fes
+general|1|Which river flows through Cairo?|Nile|Euphrates|Niger|Jordan
+general|1|How many colors are there in a rainbow?|7|5|6|8
+general|1|In which country was pizza invented?|Italy|USA|France|Greece
+general|1|What is the longest river in Algeria?|Chelif|Nile|Seybouse|Moulouya
+general|2|What is the capital of Brazil?|Brasilia|Rio de Janeiro|Sao Paulo|Salvador
+general|2|In which year did Algeria become independent?|1962|1954|1958|1965
+general|2|Which country has the most pyramids in the world?|Sudan|Egypt|Mexico|Peru
+general|2|What is the longest wall ever built?|Great Wall of China|Hadrian's Wall|Berlin Wall|Walls of Constantinople
+general|2|Who wrote "Les Miserables"?|Victor Hugo|Alexandre Dumas|Emile Zola|Moliere
+general|2|Which country receives the most tourists in the world?|France|USA|Spain|China
+general|2|What is the highest mountain in Algeria?|Mount Tahat|Lalla Khedidja|Mount Chelia|Toubkal
+general|2|How many official languages does Switzerland have?|4|2|3|5
+general|2|In which ocean is the Mariana Trench, the deepest place on Earth?|Pacific Ocean|Atlantic Ocean|Indian Ocean|Arctic Ocean
+general|2|Which people founded the city of Carthage?|The Phoenicians|The Romans|The Egyptians|The Vikings
+science|0|How many legs does an insect have?|6|8|4|10
+science|0|What do plants need from the Sun to grow?|Light|Sound|Wind|Snow
+science|0|What do we call frozen water?|Ice|Steam|Fog|Salt
+science|0|Which planet do we live on?|Earth|Mars|Venus|Saturn
+science|0|Which gas do we need to breathe to stay alive?|Oxygen|Carbon dioxide|Helium|Neon
+science|0|Which animal can change its color?|Chameleon|Elephant|Penguin|Horse
+science|0|What is the main color of plant leaves?|Green|Blue|Red|White
+science|0|Which part of a plant grows under the ground?|Roots|Leaves|Flowers|Fruits
+science|0|What do we call animals that eat only plants?|Herbivores|Carnivores|Omnivores|Predators
+science|0|What makes a rainbow appear?|Sunlight and raindrops|Wind and clouds|Moonlight|Snow
+science|1|How many teeth does an adult human usually have?|32|20|28|40
+science|1|What is the hottest planet in our Solar System?|Venus|Mercury|Mars|Jupiter
+science|1|What is the chemical symbol of oxygen?|O|Ox|Og|Om
+science|1|Which metal is liquid at room temperature?|Mercury|Iron|Aluminium|Copper
+science|1|What do bees collect from flowers to make honey?|Nectar|Water|Leaves|Seeds
+science|1|Which organ controls the whole body?|Brain|Heart|Liver|Stomach
+science|1|In which of these does sound travel the fastest?|Steel|Water|Air|Empty space
+science|1|Which planet is called the "Morning Star"?|Venus|Mars|Jupiter|Mercury
+science|1|What is the force that slows down things that rub together?|Friction|Gravity|Magnetism|Pressure
+science|1|How many hearts does an octopus have?|3|1|2|8
+science|2|What is the atomic number of carbon?|6|8|12|14
+science|2|Which planet has the biggest volcano of the Solar System, Olympus Mons?|Mars|Venus|Earth|Jupiter
+science|2|About how fast does sound travel in air?|343 m/s|34 m/s|3,430 m/s|30 m/s
+science|2|Which blood type can be given to almost everyone (universal donor)?|O negative|AB positive|A positive|B negative
+science|2|What does a seismograph measure?|Earthquakes|Wind speed|Rain|Temperature
+science|2|What kind of rock forms when lava cools down?|Igneous rock|Sedimentary rock|Metamorphic rock|Limestone
+science|2|What do we call melted rock while it is still under the ground?|Magma|Lava|Basalt|Ash
+science|2|Who described the laws of motion and universal gravity?|Isaac Newton|Albert Einstein|Galileo Galilei|Nikola Tesla
+science|2|How many elements are in the periodic table today?|118|92|108|128
+science|2|Which organ makes insulin?|Pancreas|Liver|Kidneys|Stomach
+sports|0|How many players are on the court in a tennis singles match?|2|4|1|3
+sports|0|What shape is a football (soccer) ball?|Round|Square|Oval|Triangle
+sports|0|Which sport uses a bat, a ball and wickets?|Cricket|Baseball|Golf|Hockey
+sports|0|In which sport do you swim, ride a bike and run?|Triathlon|Pentathlon|Decathlon|Marathon
+sports|0|How many points is a free throw worth in basketball?|1|2|3|0
+sports|0|Which sport is played in a ring with gloves?|Boxing|Judo|Fencing|Golf
+sports|0|What do we call the player who protects the goal in football?|Goalkeeper|Striker|Referee|Defender
+sports|0|Which sport is played on sand with a net and teams of two?|Beach volleyball|Basketball|Handball|Water polo
+sports|0|In which sport do you hit a "home run"?|Baseball|Cricket|Rugby|Golf
+sports|0|What color is the cloth of a snooker table?|Green|Blue|Red|Black
+sports|1|Which country hosted the 2014 FIFA World Cup?|Brazil|Germany|Russia|South Africa
+sports|1|How many players of one team are on a handball court, goalkeeper included?|7|6|5|11
+sports|1|Which rugby team dances the haka before its matches?|New Zealand|Australia|Fiji|South Africa
+sports|1|In which sport do countries play for the Davis Cup?|Tennis|Golf|Cycling|Rowing
+sports|1|How many periods are there in an ice hockey game?|3|2|4|5
+sports|1|Which country won the 2023 Africa Cup of Nations (played in 2024)?|Ivory Coast|Nigeria|Senegal|Egypt
+sports|1|How far is the penalty spot from the goal in football?|11 m|9 m|16 m|5 m
+sports|1|Which martial art's name means "the gentle way"?|Judo|Karate|Kung fu|Taekwondo
+sports|1|In which game do you win with a "checkmate"?|Chess|Checkers|Go|Poker
+sports|1|Which country has won the most Olympic medals in judo?|Japan|France|Russia|South Korea
+sports|2|Which Algerian boxer won Olympic gold at Paris 2024?|Imane Khelif|Hocine Soltani|Abdelhafid Benchabla|Mohamed Flissi
+sports|2|Which Algerian gymnast won Olympic gold at Paris 2024?|Kaylia Nemour|Imane Khelif|Hassiba Boulmerka|Djamel Sedjati
+sports|2|How many times has Brazil won the FIFA World Cup?|5|4|3|6
+sports|2|In which year were the first Winter Olympic Games held?|1924|1900|1936|1952
+sports|2|How heavy is the men's Olympic shot put?|7.26 kg|5 kg|10 kg|4 kg
+sports|2|How many players of one team are on a baseball field?|9|11|10|8
+sports|2|Which Grand Slam tennis tournament is played on clay?|Roland Garros|Wimbledon|US Open|Australian Open
+sports|2|Which country won the 2018 FIFA World Cup?|France|Croatia|Germany|Brazil
+sports|2|Which team did Algeria beat 2-1 at the 1982 World Cup, a famous surprise?|West Germany|Italy|Brazil|Argentina
+sports|2|How long is one lap of a standard athletics track?|400 m|200 m|500 m|1000 m
+general|0|What is the capital of Italy?|Rome|Milan|Venice|Naples
+general|0|What is the capital of the United Kingdom?|London|Manchester|Dublin|Edinburgh
+general|0|What is the capital of Tunisia?|Tunis|Sfax|Sousse|Bizerte
+general|0|What is the capital of Russia?|Moscow|Saint Petersburg|Kazan|Minsk
+general|0|What is the capital of China?|Beijing|Shanghai|Hong Kong|Wuhan
+general|0|What is the capital of Saudi Arabia?|Riyadh|Jeddah|Mecca|Dubai
+general|0|How many sides does a triangle have?|3|4|5|6
+general|0|How many sides does a hexagon have?|6|5|7|8
+general|0|How many sides does an octagon have?|8|6|7|10
+general|0|What do we call a baby dog?|Puppy|Kitten|Calf|Cub
+general|0|What do we call a baby horse?|Foal|Calf|Lamb|Chick
+general|0|Which bird is a symbol of peace?|Dove|Eagle|Crow|Parrot
+general|0|What is the fastest land animal?|Cheetah|Lion|Horse|Gazelle
+general|0|Which animal is called the "ship of the desert"?|Camel|Horse|Donkey|Elephant
+general|0|What color do you get by mixing red and yellow?|Orange|Green|Purple|Brown
+general|0|What color do you get by mixing red and white?|Pink|Purple|Orange|Grey
+general|0|How many days does February have in a normal year?|28|29|30|31
+general|0|How many seconds are there in one minute?|60|100|30|24
+general|0|How many zeros are there in one million?|6|5|7|9
+general|0|What is the Roman numeral for 10?|X|V|L|I
+general|0|In which country are the pyramids of Giza?|Egypt|Mexico|Sudan|Iraq
+general|0|In which country is the Taj Mahal?|India|Pakistan|Iran|Turkey
+general|0|In which city is the Kaaba?|Mecca|Medina|Jerusalem|Riyadh
+general|0|In which month do Muslims fast?|Ramadan|Shawwal|Muharram|Rajab
+general|0|What do we call the person who flies a plane?|Pilot|Driver|Sailor|Mechanic
+general|0|Which shape has 4 equal sides and 4 right angles?|Square|Rectangle|Triangle|Circle
+general|0|What do we call a house made of snow blocks?|Igloo|Tent|Hut|Cabin
+general|0|Which country is famous for the kimono?|Japan|China|Korea|Thailand
+general|0|Which country is famous for tulips and windmills?|Netherlands|Belgium|Denmark|Switzerland
+general|0|Which flag has a red crescent and star on green and white?|Algeria|Tunisia|Turkey|Pakistan
+general|0|Which country has a maple leaf on its flag?|Canada|USA|Sweden|Norway
+general|0|Which flag is a red circle on a white background?|Japan|China|South Korea|Bangladesh
+general|0|What is the largest country in the world by area?|Russia|Canada|China|USA
+general|0|What is the longest river in Africa?|Nile|Congo|Niger|Zambezi
+general|0|Which sea is between Europe and North Africa?|Mediterranean Sea|Red Sea|Black Sea|Caspian Sea
+general|0|In which country is the city of Marrakesh?|Morocco|Algeria|Tunisia|Egypt
+general|0|Which language is spoken in Mexico?|Spanish|Portuguese|English|French
+general|0|What is the largest city in Algeria?|Algiers|Oran|Constantine|Setif
+general|0|Which famous Algerian dish is made with semolina?|Couscous|Paella|Pizza|Sushi
+general|0|Which ship sank in 1912 after hitting an iceberg?|Titanic|Britannic|Lusitania|Queen Mary
+general|0|In which country is Mount Fuji, a famous volcano?|Japan|China|Indonesia|Italy
+general|0|Which company makes the iPhone?|Apple|Samsung|Google|Nokia
+general|0|Which social network did Mark Zuckerberg create?|Facebook|Twitter|Snapchat|TikTok
+general|0|What is the currency of the United Kingdom?|Pound sterling|Euro|Dollar|Franc
+general|0|What has keys but cannot open locks?|A piano|A door|A map|A car
+general|0|What has hands but cannot clap?|A clock|A robot|A statue|A glove
+general|0|Ali is taller than Sami. Sami is taller than Rania. Who is the shortest?|Rania|Sami|Ali|We cannot know
+general|0|Which is heavier: 1 kg of feathers or 1 kg of stones?|They weigh the same|The stones|The feathers|It depends on the day
+general|0|Which word is the odd one out: dog, cat, horse, car?|Car|Dog|Cat|Horse
+general|0|Which letter comes next: Z, Y, X, W, ...?|V|U|T|A
+general|0|If today is Friday, what day was it yesterday?|Thursday|Saturday|Wednesday|Sunday
+general|0|What comes after Monday, Tuesday, Wednesday?|Thursday|Friday|Sunday|Saturday
+general|1|What is the capital of Senegal?|Dakar|Bamako|Abidjan|Conakry
+general|1|What is the capital of Mali?|Bamako|Niamey|Dakar|Ouagadougou
+general|1|What is the capital of Nigeria?|Abuja|Lagos|Kano|Ibadan
+general|1|What is the capital of Argentina?|Buenos Aires|Santiago|Lima|Montevideo
+general|1|What is the capital of Portugal?|Lisbon|Porto|Madrid|Seville
+general|1|What is the capital of Greece?|Athens|Thessaloniki|Sparta|Nicosia
+general|1|What is the capital of India?|New Delhi|Mumbai|Kolkata|Bangalore
+general|1|What is the capital of South Korea?|Seoul|Busan|Pyongyang|Incheon
+general|1|What is the capital of Libya?|Tripoli|Benghazi|Misrata|Sirte
+general|1|What is the capital of Vietnam?|Hanoi|Ho Chi Minh City|Da Nang|Hue
+general|1|Which Algerian city is nicknamed "El Bahia"?|Oran|Annaba|Bejaia|Tlemcen
+general|1|In which Algerian city is the Casbah, a UNESCO World Heritage site?|Algiers|Oran|Constantine|Ghardaia
+general|1|What is "Deglet Nour", famous in Biskra?|A kind of date|A kind of fig|A kind of olive|A kind of orange
+general|1|Who led the Algerian resistance against France in the 1830s and 1840s?|Emir Abdelkader|Messali Hadj|Abdelhamid Ben Badis|Ahmed Ben Bella
+general|1|On which date did the Algerian War of Independence begin?|1 November 1954|5 July 1962|8 May 1945|19 March 1962
+general|1|Who was the first president of independent Algeria?|Ahmed Ben Bella|Houari Boumediene|Chadli Bendjedid|Mohamed Boudiaf
+general|1|What is the name of the Algerian national anthem?|Kassaman|Mawtini|Biladi|Humat al-Hima
+general|1|Which music style made Cheb Khaled famous?|Rai|Chaabi|Andalusian|Gnawa
+general|1|Which Carthaginian general crossed the Alps with elephants?|Hannibal|Hamilcar|Scipio|Jugurtha
+general|1|Which Roman city was buried by the volcano Vesuvius in 79 AD?|Pompeii|Rome|Athens|Carthage
+general|1|Who wrote "Don Quixote"?|Miguel de Cervantes|Victor Hugo|Dante Alighieri|William Shakespeare
+general|1|Who painted "The Starry Night"?|Vincent van Gogh|Pablo Picasso|Claude Monet|Salvador Dali
+general|1|Who wrote "The Little Prince"?|Antoine de Saint-Exupery|Jules Verne|Albert Camus|Victor Hugo
+general|1|Who wrote "Around the World in Eighty Days"?|Jules Verne|H. G. Wells|Mark Twain|Alexandre Dumas
+general|1|In which museum is the Mona Lisa?|The Louvre|The Prado|The British Museum|The Uffizi
+general|1|In which city is the Hagia Sophia?|Istanbul|Athens|Rome|Cairo
+general|1|In which country is Petra, a city carved in rock?|Jordan|Egypt|Syria|Lebanon
+general|1|Which country has had the most people in the world since 2023?|India|China|USA|Indonesia
+general|1|Which river carries the most water in the world?|Amazon|Nile|Congo|Mississippi
+general|1|What is the largest lake in Africa?|Lake Victoria|Lake Chad|Lake Tanganyika|Lake Malawi
+general|1|In which country is Mount Kilimanjaro?|Tanzania|Kenya|Uganda|Ethiopia
+general|1|Which sea separates Africa from the Arabian Peninsula?|Red Sea|Mediterranean Sea|Black Sea|Dead Sea
+general|1|What is the currency of Morocco?|Dirham|Dinar|Riyal|Lira
+general|1|Where is the headquarters of the United Nations?|New York|Geneva|Paris|Washington
+general|1|In which year did World War I begin?|1914|1918|1939|1905
+general|1|In which year did World War II end?|1945|1939|1918|1950
+general|1|Who was the first human to travel to space, in 1961?|Yuri Gagarin|Neil Armstrong|Buzz Aldrin|John Glenn
+general|1|Which explorer reached America in 1492?|Christopher Columbus|Vasco da Gama|Ferdinand Magellan|Marco Polo
+general|1|Which language does the word "algebra" come from?|Arabic|Greek|Latin|Persian
+general|1|Which language is spoken in Iran?|Persian|Arabic|Turkish|Urdu
+general|1|Which country has a cedar tree on its flag?|Lebanon|Cyprus|Syria|Canada
+general|1|From which country does paella come?|Spain|Italy|Mexico|Portugal
+general|1|What is the main ingredient of hummus?|Chickpeas|Lentils|Beans|Rice
+general|1|What is the main ingredient of guacamole?|Avocado|Tomato|Pepper|Cucumber
+general|1|What is the Roman numeral for 50?|L|C|D|X
+general|1|How many strings does a violin have?|4|5|6|3
+general|1|How many strings does a classical guitar have?|6|4|5|8
+general|1|What is the name of the line at 0 degrees latitude?|The Equator|The Prime Meridian|Tropic of Cancer|Arctic Circle
+general|1|What does "www" stand for in a web address?|World Wide Web|World Web Window|Wide World Wire|Web World Wide
+general|1|Who founded Microsoft with Paul Allen?|Bill Gates|Steve Jobs|Mark Zuckerberg|Elon Musk
+general|1|A clock shows 3:00. What is the angle between its hands?|90 degrees|180 degrees|45 degrees|60 degrees
+general|1|You overtake the runner in second place. What place are you in now?|Second|First|Third|Last
+general|1|How many months of the year have 28 days?|All 12|1|2|6
+general|1|What is always coming but never arrives?|Tomorrow|Today|The bus|The night
+general|1|What can you catch but not throw?|A cold|A ball|A fish|A stone
+general|1|Mary's father has 4 daughters: Lala, Lele, Lili and ...?|Mary|Lolo|Lulu|Lyly
+general|1|Yesterday was Monday. What day is the day after tomorrow?|Thursday|Wednesday|Friday|Tuesday
+general|1|Which letter comes next: A, C, E, G, ...?|I|H|J|K
+general|1|Some cats are black. Tom is a cat. Is Tom surely black?|No, not surely|Yes, surely|Tom is white|Only at night
+general|1|I have cities but no houses, rivers but no water. What am I?|A map|A book|A dream|A painting
+general|1|What gets wetter the more it dries?|A towel|Water|The Sun|Soap
+general|1|What has a neck but no head?|A bottle|A hat|A shoe|A spoon
+general|1|What is full of holes but still holds water?|A sponge|A net|A bucket|A plate
+general|1|A rooster lays an egg on a roof. Which way does it roll?|Roosters don't lay eggs|To the left|To the right|Down the middle
+general|1|What goes up but never comes down?|Your age|A ball|A plane|Smoke
+general|2|What is the capital of Kazakhstan?|Astana|Almaty|Tashkent|Bishkek
+general|2|What is the capital of Mauritania?|Nouakchott|Nouadhibou|Bamako|Dakar
+general|2|What is the capital of Myanmar?|Naypyidaw|Yangon|Mandalay|Bangkok
+general|2|What is the capital of Switzerland?|Bern|Zurich|Geneva|Basel
+general|2|Which country has the longest coastline in the world?|Canada|Russia|Indonesia|Australia
+general|2|Which country is completely surrounded by South Africa?|Lesotho|Eswatini|Botswana|Namibia
+general|2|Which two countries share the longest border in the world?|Canada and USA|Russia and Kazakhstan|Chile and Argentina|China and Mongolia
+general|2|How many time zones does Russia have?|11|9|7|13
+general|2|What is the lowest place on land on Earth?|The Dead Sea shore|Death Valley|The Caspian Sea|Lake Assal
+general|2|Which country has Toubkal, the highest peak of the Atlas Mountains?|Morocco|Algeria|Tunisia|Libya
+general|2|The M'zab Valley, a UNESCO site, is in which Algerian wilaya?|Ghardaia|Biskra|Adrar|Bechar
+general|2|Which city is known as the capital of the Aures region?|Batna|Biskra|Khenchela|Setif
+general|2|What is the name of the great mosque of Algiers with the world's tallest minaret?|Djamaa El Djazair|Ketchaoua Mosque|Djamaa El Kebir|Hassan II Mosque
+general|2|Who wrote the words of the Algerian anthem "Kassaman"?|Moufdi Zakaria|Mohammed Dib|Kateb Yacine|Malek Bennabi
+general|2|Which Algerian writer wrote the novel "Nedjma"?|Kateb Yacine|Mohammed Dib|Assia Djebar|Mouloud Feraoun
+general|2|Which writer, born in Algeria, won the Nobel Prize in Literature in 1957?|Albert Camus|Jean-Paul Sartre|Andre Gide|Kateb Yacine
+general|2|Which Numidian king fought a long war against Rome?|Jugurtha|Massinissa|Juba II|Hannibal
+general|2|Which scholar, born in Tunis, wrote the "Muqaddimah"?|Ibn Khaldun|Ibn Rushd|Ibn Sina|Al-Farabi
+general|2|Which traveller from Tangier explored much of the world in the 14th century?|Ibn Battuta|Ibn Khaldun|Ibn Sina|Al-Idrisi
+general|2|The word "algorithm" comes from the name of which scholar?|Al-Khwarizmi|Ibn Sina|Al-Biruni|Ibn Rushd
+general|2|Which dynasty built the Great Mosque of Cordoba?|The Umayyads|The Abbasids|The Ottomans|The Fatimids
+general|2|In which city is the Alhambra palace?|Granada|Seville|Cordoba|Toledo
+general|2|In which year did the Ottomans take Constantinople?|1453|1492|1071|1517
+general|2|In which year did the Berlin Wall fall?|1989|1991|1975|1961
+general|2|Who painted the ceiling of the Sistine Chapel?|Michelangelo|Raphael|Leonardo da Vinci|Botticelli
+general|2|Who composed the "Moonlight Sonata"?|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Johann Sebastian Bach|Frederic Chopin
+general|2|What is the Roman numeral MMXXIV?|2024|2014|2026|1924
+general|2|Which country is the biggest producer of coffee?|Brazil|Colombia|Ethiopia|Vietnam
+general|2|Which spice is the most expensive by weight?|Saffron|Vanilla|Cardamom|Black pepper
+general|2|You pass the last runner in a race. What place are you in?|Impossible|Last|Second to last|First
+general|2|A plane crashes right on the Algeria-Tunisia border. Where are the survivors buried?|Nowhere, they are alive|In Algeria|In Tunisia|On the border
+general|2|5 machines make 5 toys in 5 minutes. How long do 100 machines take for 100 toys?|5 minutes|100 minutes|20 minutes|1 minute
+general|2|A bat and a ball cost 110 DA. The bat costs 100 DA more than the ball. How much is the ball?|5 DA|10 DA|1 DA|15 DA
+general|2|All Bloops are Razzies and all Razzies are Lazzies. Are all Bloops Lazzies?|Yes|No|Only some|We cannot know
+general|2|How many times can you subtract 10 from 100?|Once|10 times|9 times|Never
+general|2|Which number is the odd one out: 2, 3, 5, 9, 11?|9|2|5|11
+general|2|Hassan has 3 sisters. Each sister has 1 brother. How many children are there?|4|6|7|5
+general|2|A doctor gives you 3 pills, one every half hour. How long do they last?|1 hour|1 hour 30 minutes|2 hours|30 minutes
+general|2|The more you take, the more you leave behind. What are they?|Footsteps|Photos|Coins|Memories
+general|2|Which country has three capital cities?|South Africa|Bolivia|Switzerland|Netherlands
+general|2|Which line at 0 degrees longitude passes through London?|The Prime Meridian|The Equator|The Tropic of Capricorn|The Date Line
+science|0|Which of these animals lays eggs?|Chicken|Cow|Dog|Cat
+science|0|Which bird cannot fly?|Penguin|Sparrow|Eagle|Pigeon
+science|0|What is the natural satellite of the Earth?|The Moon|The Sun|Mars|A comet
+science|0|What do plants give off into the air during the day?|Oxygen|Carbon dioxide|Nitrogen|Smoke
+science|0|In which state is water when it is steam?|Gas|Liquid|Solid|Powder
+science|0|Which magnet poles attract each other?|North and South|North and North|South and South|None of them
+science|0|What is the largest land animal?|African elephant|Giraffe|Rhinoceros|Hippopotamus
+science|0|Which of these animals is a reptile?|Crocodile|Frog|Shark|Whale
+science|0|What does a thermometer measure?|Temperature|Weight|Speed|Time
+science|0|What do we call baby frogs?|Tadpoles|Larvae|Chicks|Pups
+science|0|Which part of the body has the iris and the pupil?|The eye|The ear|The heart|The tongue
+science|0|What is the main source of energy for the Earth?|The Sun|The Moon|The wind|Oil
+science|0|What happens to water at 0 degrees Celsius?|It freezes|It boils|It evaporates|Nothing
+science|0|Which shape is the Earth closest to?|A sphere|A cube|A flat disc|A cylinder
+science|0|Which animal sleeps through the winter (hibernates)?|Bear|Lion|Horse|Camel
+science|0|What do we call animals that eat meat?|Carnivores|Herbivores|Omnivores|Insectivores
+science|0|Which gas makes party balloons float?|Helium|Oxygen|Carbon dioxide|Nitrogen
+science|0|What do we call the hot liquid rock that comes out of a volcano?|Lava|Magma|Ash|Steam
+science|0|What is the opening at the top of a volcano called?|Crater|Cave|Tunnel|Valley
+science|0|What is the outer layer of the Earth called?|Crust|Core|Mantle|Shell
+science|0|How long does the Earth take to go around the Sun?|About 365 days|24 hours|30 days|10 years
+science|0|How long does the Earth take to spin once?|About 24 hours|365 days|12 hours|7 days
+science|0|Who was the first person to walk on the Moon?|Neil Armstrong|Yuri Gagarin|Buzz Aldrin|Michael Collins
+science|0|Which part of a plant makes food with sunlight?|The leaves|The roots|The flowers|The seeds
+science|0|Which vitamin is found in oranges and lemons?|Vitamin C|Vitamin D|Vitamin K|Vitamin B12
+science|0|What is the normal human body temperature?|About 37 degrees Celsius|About 33 degrees Celsius|About 40 degrees Celsius|About 30 degrees Celsius
+science|0|How do fish breathe?|With gills|With lungs|With their fins|They don't breathe
+science|0|Which sea animal has eight arms and three hearts?|Octopus|Starfish|Crab|Jellyfish
+science|0|Which device turns sunlight into electricity?|Solar panel|Wind turbine|Battery|Light bulb
+science|0|Which of these is a renewable energy?|Solar energy|Coal|Oil|Natural gas
+science|0|Which direction does a compass needle point to?|North|East|West|Down
+science|0|Which animal has a trunk?|Elephant|Rhinoceros|Hippopotamus|Giraffe
+science|0|What is the colour of the sky caused by?|Sunlight scattered by air|Blue gas|The sea's reflection|Blue clouds
+science|0|Which planet has the most moons we know of?|Saturn|Earth|Mars|Venus
+science|1|Which planet has the Great Red Spot, a giant storm?|Jupiter|Mars|Saturn|Venus
+science|1|What do we call a scientist who studies stars and planets?|Astronomer|Biologist|Geologist|Chemist
+science|1|What do we call a scientist who studies volcanoes?|Volcanologist|Meteorologist|Astronomer|Botanist
+science|1|Which scale is famous for measuring earthquakes?|Richter scale|Celsius scale|Beaufort scale|Decibel scale
+science|1|Which layer of the Earth is the deepest?|Inner core|Mantle|Crust|Outer core
+science|1|What is a hot spring that shoots water into the air?|Geyser|Volcano|Waterfall|Fountain
+science|1|What is the chemical symbol of sodium?|Na|So|S|Sd
+science|1|What is the chemical symbol of silver?|Ag|Si|Sv|Au
+science|1|Which gas has the symbol He?|Helium|Hydrogen|Hafnium|Mercury
+science|1|What causes day and night?|The Earth spinning|The Moon moving|The clouds|The Sun going around the Earth
+science|1|What is the name of our galaxy?|The Milky Way|Andromeda|Orion|Sirius
+science|1|How do plants make their food?|Photosynthesis|Respiration|Digestion|Evaporation
+science|1|What is it called when water turns into vapour?|Evaporation|Condensation|Melting|Freezing
+science|1|What is it called when water vapour turns into drops?|Condensation|Evaporation|Sublimation|Fusion
+science|1|Which part of the blood carries oxygen?|Red blood cells|White blood cells|Platelets|Plasma
+science|1|What is the longest bone in the human body?|Femur|Spine|Humerus|Tibia
+science|1|How many chambers does the human heart have?|4|2|3|6
+science|1|Which nutrients build muscles?|Proteins|Sugars|Fats|Vitamins
+science|1|What is the unit of electric current?|Ampere|Volt|Watt|Ohm
+science|1|What is the unit of power?|Watt|Joule|Newton|Pascal
+science|1|What is the unit used to measure how loud a sound is?|Decibel|Hertz|Lux|Volt
+science|1|Who explained evolution by natural selection?|Charles Darwin|Gregor Mendel|Louis Pasteur|Isaac Newton
+science|1|What is the chemical formula of carbon dioxide?|CO2|CO|C2O|O2
+science|1|What is the lightest element?|Hydrogen|Helium|Lithium|Oxygen
+science|1|What is the pH of an acid?|Less than 7|Exactly 7|More than 7|Always 14
+science|1|Which metal is most used in electric wires?|Copper|Iron|Gold|Lead
+science|1|Diamond and graphite are both made of which element?|Carbon|Silicon|Oxygen|Calcium
+science|1|What is the only mammal that can really fly?|The bat|The flying squirrel|The flying fish|The ostrich
+science|1|What do we call a group of wolves?|A pack|A herd|A flock|A school
+science|1|What do we call animals that are active at night?|Nocturnal|Diurnal|Aquatic|Domestic
+science|1|What is a baby kangaroo called?|Joey|Cub|Calf|Pup
+science|1|What is the fastest bird when it dives?|Peregrine falcon|Golden eagle|Ostrich|Swallow
+science|1|Is a spider an insect?|No, it is an arachnid|Yes|Only the females|Only young spiders
+science|1|Which gas makes fizzy drinks bubble?|Carbon dioxide|Oxygen|Hydrogen|Helium
+science|1|Why do we see lightning before we hear thunder?|Light is faster than sound|Sound is faster than light|Thunder comes later|Our eyes are closer
+science|1|Which force keeps the planets going around the Sun?|Gravity|Magnetism|Friction|The wind
+science|1|What does a prism do to white light?|Splits it into colours|Makes it brighter|Turns it off|Makes it red
+science|1|On which part of the eye is the image formed?|The retina|The cornea|The iris|The pupil
+science|1|What do we call the bending of light when it enters water?|Refraction|Reflection|Diffraction|Absorption
+science|1|Which planet lost its planet status in 2006?|Pluto|Mercury|Mars|Neptune
+science|1|How many legs does a crab have, claws included?|10|8|6|12
+science|1|Which organ filters toxins and makes bile?|Liver|Lungs|Heart|Stomach
+science|2|Which country has the most active volcanoes?|Indonesia|Japan|Italy|Iceland
+science|2|Which volcano is the most active in Europe?|Etna|Vesuvius|Stromboli|Teide
+science|2|What do we call the fast cloud of hot gas, ash and rock from a volcano?|Pyroclastic flow|Lava lake|Geyser|Avalanche
+science|2|What is the chemical symbol of potassium?|K|P|Po|Pt
+science|2|What is the freezing point of water in Kelvin?|273.15 K|0 K|100 K|373.15 K
+science|2|What causes the seasons on Earth?|The tilt of the Earth's axis|The distance to the Sun|The Moon|The clouds
+science|2|Which is the nearest large galaxy to the Milky Way?|Andromeda|Triangulum|Sombrero|Whirlpool
+science|2|What is the brightest star in the night sky?|Sirius|Polaris|Vega|Betelgeuse
+science|2|What does a light-year measure?|A distance|A time|A speed|A brightness
+science|2|Which blood vessels carry blood away from the heart?|Arteries|Veins|Capillaries|Nerves
+science|2|Which blood cells help the blood to clot?|Platelets|Red blood cells|White blood cells|Neurons
+science|2|What is the smallest bone in the human body?|The stapes, in the ear|The femur|A rib|A toe bone
+science|2|A lack of which mineral most often causes anaemia?|Iron|Calcium|Zinc|Sodium
+science|2|About how much blood does an adult have?|5 liters|1 liter|10 liters|20 liters
+science|2|What is the unit of energy?|Joule|Watt|Volt|Newton
+science|2|What is the unit of frequency?|Hertz|Decibel|Watt|Meter
+science|2|In E = mc2, what does c stand for?|The speed of light|The mass|The energy|A constant 2
+science|2|Who said in the 16th century that the Earth goes around the Sun?|Nicolaus Copernicus|Galileo Galilei|Ptolemy|Johannes Kepler
+science|2|Who made the first vaccine against rabies?|Louis Pasteur|Edward Jenner|Robert Koch|Alexander Fleming
+science|2|Who is called the "father of genetics"?|Gregor Mendel|Charles Darwin|James Watson|Francis Crick
+science|2|Which physician wrote "The Canon of Medicine" around 1025?|Ibn Sina|Ibn Rushd|Al-Razi|Ibn Khaldun
+science|2|Which scholar is called the father of optics, author of the "Book of Optics"?|Ibn al-Haytham|Al-Khwarizmi|Ibn Sina|Al-Biruni
+science|2|How many moons does Mars have?|2|1|0|4
+science|2|What is the largest moon of Saturn?|Titan|Europa|Ganymede|Io
+science|2|Which planet has Ganymede, the largest moon of the Solar System?|Jupiter|Saturn|Neptune|Uranus
+science|2|At what temperature does water boil in Fahrenheit?|212|100|180|200
+science|2|What is the chemical formula of methane?|CH4|CO2|H2O|NH3
+science|2|What is the chemical formula of ammonia?|NH3|CH4|NO2|H2S
+science|2|Which acid is found in our stomach?|Hydrochloric acid|Citric acid|Sulfuric acid|Acetic acid
+science|2|Which alloy is made of copper and zinc?|Brass|Bronze|Steel|Pewter
+science|2|Steel is mainly made of iron and which element?|Carbon|Copper|Tin|Lead
+science|2|Which is the most common metal in the Earth's crust?|Aluminium|Iron|Copper|Gold
+science|2|What is the largest fish in the world?|Whale shark|Blue whale|Great white shark|Tuna
+science|2|About how long is an elephant pregnant?|22 months|9 months|12 months|36 months
+science|2|How many milk teeth does a child usually have?|20|32|28|24
+science|2|Which organ does hepatitis attack?|Liver|Lungs|Heart|Kidneys
+science|2|At the top of a high mountain, water boils at a temperature that is...|Lower|Higher|The same|It cannot boil
+science|2|Which colour of visible light has the longest wavelength?|Red|Violet|Green|Blue
+science|2|What kind of mirror do car side mirrors use to show a wider view?|Convex|Concave|Flat|Two-way
+science|2|Which lens corrects short sight (myopia)?|A diverging lens|A converging lens|A prism|Flat glass
+science|2|Which lenses correct long sight (hyperopia)?|Converging lenses|Diverging lenses|Prisms|Mirrors
+science|2|Which part of the eye controls how much light gets in?|The iris|The retina|The cornea|The lens
+science|2|What unit do opticians use for the power of a lens?|Diopter|Lumen|Lux|Candela
+science|2|What does DNA stand for?|Deoxyribonucleic acid|Dinitrogen acid|Double nucleic acid|Dextrose nitric acid
+sports|0|In which sport do you knock down pins with a ball?|Bowling|Golf|Baseball|Cricket
+sports|0|In which sport do you hit a ball over a net on a table?|Table tennis|Tennis|Badminton|Squash
+sports|0|Which sport is Michael Jordan famous for?|Basketball|Baseball|Football|Golf
+sports|0|Which sport is Roger Federer famous for?|Tennis|Golf|Football|Cycling
+sports|0|Which footballer is nicknamed "CR7"?|Cristiano Ronaldo|Ronaldinho|Ronaldo Nazario|Kylian Mbappe
+sports|0|How many points does a team get for a win in most football leagues?|3|2|1|4
+sports|0|What do we call three goals by one player in one match?|A hat-trick|A double|A treble|A brace
+sports|0|In which sport do you hear "on your marks, get set, go"?|Sprinting|Tennis|Football|Golf
+sports|0|In which sport can you swim the "butterfly"?|Swimming|Tennis|Golf|Boxing
+sports|0|In which sport is the "Ballon d'Or" given?|Football|Basketball|Tennis|Rugby
+sports|0|Which chess piece can jump over other pieces?|Knight|Bishop|Rook|Queen
+sports|0|What is the most powerful piece in chess?|Queen|King|Rook|Knight
+sports|0|What is the nickname of the Algerian national football team?|The Fennecs|The Lions|The Eagles|The Pharaohs
+sports|0|Which country hosted the 2022 FIFA World Cup?|Qatar|Russia|Brazil|UAE
+sports|0|Which country hosted the 2010 FIFA World Cup, the first in Africa?|South Africa|Egypt|Morocco|Nigeria
+sports|0|Which national team did Zinedine Zidane play for?|France|Algeria|Spain|Italy
+sports|0|Which part of the body can a football field player not use?|Hands and arms|Head|Chest|Knees
+sports|0|What shape is a rugby ball?|Oval|Round|Square|Flat
+sports|0|In tennis, which score comes after 15 and 30?|40|45|50|35
+sports|0|In which sport is the "Super Bowl" played?|American football|Basketball|Baseball|Ice hockey
+sports|0|In which sport do you throw "jabs" and "uppercuts"?|Boxing|Fencing|Judo|Wrestling
+sports|0|Which belt colour usually means an expert in karate?|Black|White|Yellow|Green
+sports|0|What does "KO" mean in boxing?|Knockout|Kick out|Keep on|Knee off
+sports|0|Which swimming stroke is done on the back?|Backstroke|Breaststroke|Butterfly|Freestyle
+sports|0|What is the shortest outdoor Olympic sprint race?|100 m|50 m|60 m|200 m
+sports|0|What does a referee show to warn a football player?|A yellow card|A red card|A green card|A blue card
+sports|0|In which sport do you use a bow and arrows?|Archery|Fencing|Darts|Shooting
+sports|0|In which sport do players use skis to go down snowy slopes?|Alpine skiing|Ice hockey|Curling|Luge
+sports|0|How many players are there in a game of chess?|2|1|4|3
+sports|1|How many players of one team are on an ice hockey rink?|6|5|7|11
+sports|1|In which sport do riders on horses hit a ball with a mallet?|Polo|Cricket|Hockey|Golf
+sports|1|What is the area where a football goalkeeper may use his hands?|The penalty area|The centre circle|The corner|The touchline
+sports|1|What colour is the leader's jersey in the Tour de France?|Yellow|Green|Pink|Red
+sports|1|Which chess move lets the king and a rook move together?|Castling|En passant|Promotion|Fork
+sports|1|How many pieces does each player have at the start of chess?|16|12|20|8
+sports|1|Which national team is nicknamed "the Pharaohs"?|Egypt|Morocco|Tunisia|Sudan
+sports|1|Which national team is nicknamed "the Atlas Lions"?|Morocco|Cameroon|Senegal|Algeria
+sports|1|Which country was the first from Africa to reach a World Cup semi-final, in 2022?|Morocco|Senegal|Cameroon|Ghana
+sports|1|In which year did Algeria win its first Africa Cup of Nations?|1990|2019|1982|1986
+sports|1|Who scored the winning goal for Algeria in the 2019 Africa Cup of Nations final?|Baghdad Bounedjah|Riyad Mahrez|Youcef Belaili|Sofiane Feghouli
+sports|1|With which club did Riyad Mahrez win the Premier League in 2016?|Leicester City|Manchester City|Arsenal|Chelsea
+sports|1|At which World Cup did Algeria first reach the round of 16?|2014|2010|1982|1986
+sports|1|How many teams play in the FIFA World Cup since 2026?|48|32|24|64
+sports|1|Which boxer was known as "The Greatest"?|Muhammad Ali|Mike Tyson|Floyd Mayweather|Joe Frazier
+sports|1|Which country is the home of taekwondo?|South Korea|Japan|China|Thailand
+sports|1|In which country was basketball invented?|USA|Spain|United Kingdom|France
+sports|1|In which country were the modern rules of football written in 1863?|England|Brazil|Italy|Scotland
+sports|1|How many players are in a cricket team?|11|9|10|12
+sports|1|On which surface is Wimbledon played?|Grass|Clay|Hard court|Carpet
+sports|1|Which man has won the most Grand Slam tennis singles titles?|Novak Djokovic|Rafael Nadal|Roger Federer|Pete Sampras
+sports|1|Which player has won Roland Garros the most times?|Rafael Nadal|Novak Djokovic|Roger Federer|Bjorn Borg
+sports|1|In Formula 1, which flag shows the end of the race?|The chequered flag|The red flag|The yellow flag|The green flag
+sports|1|About how long is a half marathon?|21.1 km|10 km|15 km|25 km
+sports|1|How many events are there in a decathlon?|10|7|5|8
+sports|1|Who has won the most Olympic medals ever?|Michael Phelps|Usain Bolt|Carl Lewis|Larisa Latynina
+sports|1|In which city were the 2020 Summer Olympics held (in 2021)?|Tokyo|Beijing|Rio de Janeiro|London
+sports|1|Which city will host the 2028 Summer Olympics?|Los Angeles|Brisbane|Madrid|Rome
+sports|1|Which city hosted the 2016 Summer Olympics?|Rio de Janeiro|London|Tokyo|Beijing
+sports|1|In volleyball, how many touches may a team make before sending the ball over?|3|2|4|5
+sports|1|In darts, what is the highest score with 3 darts?|180|150|160|200
+sports|1|In golf, what is one stroke over par called?|Bogey|Birdie|Eagle|Albatross
+sports|1|How many points is a try worth in rugby union?|5|3|4|7
+sports|1|In basketball, what is it called to walk with the ball without dribbling?|Travelling|Dribbling|Dunking|Rebounding
+sports|1|What is a tennis serve that the opponent cannot touch?|An ace|A let|A volley|A smash
+sports|1|What does VAR mean in football?|Video Assistant Referee|Very Active Referee|Video Action Replay|Visual Area Rule
+sports|1|How long is extra time in a football match?|2 x 15 minutes|2 x 10 minutes|1 x 20 minutes|2 x 20 minutes
+sports|1|How many penalties does each team take in a shoot-out before sudden death?|5|3|4|6
+sports|1|Which country has won the most Africa Cup of Nations titles?|Egypt|Cameroon|Ghana|Nigeria
+sports|1|Which club has won the most UEFA Champions League titles?|Real Madrid|AC Milan|Barcelona|Bayern Munich
+sports|1|Which Brazilian is called "O Rei" (the King) and won 3 World Cups?|Pele|Ronaldo|Ronaldinho|Neymar
+sports|1|Which Argentine scored the "Hand of God" goal in 1986?|Diego Maradona|Lionel Messi|Gabriel Batistuta|Mario Kempes
+sports|1|In table tennis, how many points do you need to win a game?|11|21|15|10
+sports|1|Which sport uses a pommel horse?|Gymnastics|Horse riding|Polo|Rodeo
+sports|1|How long is one round in men's professional boxing?|3 minutes|2 minutes|5 minutes|4 minutes
+sports|1|What do the colours of judo belts show?|The level of the fighter|The team|The country|The weight
+sports|1|Which swimming stroke is the fastest?|Freestyle (front crawl)|Butterfly|Breaststroke|Backstroke
+sports|1|In which sport does a fencer use a mask and a blade?|Fencing|Judo|Ice hockey|Archery
+sports|1|Which country is famous for the cricket legend Sachin Tendulkar?|India|Pakistan|England|Australia
+sports|2|Which national team is nicknamed "the Indomitable Lions"?|Cameroon|Senegal|Morocco|Kenya
+sports|2|Which countries are the main hosts of the 2030 FIFA World Cup?|Spain, Portugal and Morocco|France and Italy|Brazil and Argentina|USA and Canada
+sports|2|Who was Algeria's coach when it won the 2019 Africa Cup of Nations?|Djamel Belmadi|Rabah Madjer|Vahid Halilhodzic|Christian Gourcuff
+sports|2|Which Algerian scored a famous back-heel goal for Porto in the 1987 European Cup final?|Rabah Madjer|Lakhdar Belloumi|Salah Assad|Riyad Mahrez
+sports|2|Which Algerian was African Footballer of the Year in 1981?|Lakhdar Belloumi|Rabah Madjer|Riyad Mahrez|Salah Assad
+sports|2|Who was named best player of the 2019 Africa Cup of Nations?|Ismael Bennacer|Riyad Mahrez|Baghdad Bounedjah|Sadio Mane
+sports|2|In which year did Algeria beat Egypt in Omdurman to reach the World Cup?|2009|2013|2005|2017
+sports|2|Who scored Algeria's goal against Egypt in Omdurman in 2009?|Antar Yahia|Karim Ziani|Rafik Saifi|Abdelkader Ghezzal
+sports|2|Which team beat Algeria in the round of 16 of the 2014 World Cup?|Germany|Brazil|Argentina|Belgium
+sports|2|Which Algerian club was the first to win the African Champions Cup, in 1976?|MC Alger|JS Kabylie|ES Setif|USM Alger
+sports|2|Which Algerian club is nicknamed "the Canaries"?|JS Kabylie|MC Oran|USM Alger|ES Setif
+sports|2|Which Algerian runner won the Olympic 1500 m gold in 1996?|Noureddine Morceli|Taoufik Makhloufi|Djabir Said-Guerni|Ali Saidi-Sief
+sports|2|Who became Algeria's first Olympic champion, in Barcelona 1992?|Hassiba Boulmerka|Nouria Merah-Benida|Noureddine Morceli|Taoufik Makhloufi
+sports|2|Which country is the home of capoeira?|Brazil|Cuba|Mexico|Portugal
+sports|2|In which sport is the Ryder Cup played?|Golf|Tennis|Cricket|Rugby
+sports|2|In which sport is the America's Cup famous?|Sailing|Golf|Football|Tennis
+sports|2|How many hurdles are there in a 110 m hurdles race?|10|8|12|11
+sports|2|What is the Olympic motto "Citius, Altius, Fortius" in English?|Faster, Higher, Stronger|Peace and Sport|Win Together|Strong and Proud
+sports|2|How many players of a field hockey team are on the field?|11|10|9|7
+sports|2|How many players of a water polo team are in the water?|7|6|5|11
+sports|2|What is the maximum break in snooker (normally)?|147|155|100|180
+sports|2|What is a perfect score in ten-pin bowling?|300|200|250|100
+sports|2|In golf, what is two strokes under par called?|Eagle|Birdie|Albatross|Bogey
+sports|2|How many points is a field goal worth in American football?|3|2|1|6
+sports|2|How many substitutions may a football team make in a match today?|5|3|4|6
+sports|2|How high is a basketball hoop?|3.05 m|2.50 m|3.50 m|4.00 m
+sports|2|In chess, what is it called when a player cannot move but is not in check?|Stalemate|Checkmate|Castling|En passant
+sports|2|Which country has won the most Rugby World Cups?|South Africa|New Zealand|Australia|England
+sports|2|In badminton, how many points do you need to win a game?|21|11|15|25
+sports|2|In volleyball, how many points do you need to win a normal set?|25|21|15|30
+sports|2|Which sport takes place in a velodrome?|Track cycling|Horse racing|Motor racing|Athletics
+sports|2|What colour is the centre of an archery target?|Gold (yellow)|Red|Blue|Black
+sports|2|In which sport do players shout "Fore!" to warn others?|Golf|Tennis|Cricket|Rugby
+sports|2|What is the "Fosbury flop" used for?|High jump|Long jump|Pole vault|Triple jump
+sports|2|What are the three weapons in Olympic fencing?|Foil, epee and sabre|Sword, knife and spear|Foil, sabre and dagger|Epee, rapier and axe
+sports|2|How many Olympic gold medals did Usain Bolt win?|8|6|9|11
+sports|2|Which country won the first Africa Cup of Nations, in 1957?|Egypt|Ethiopia|Sudan|Ghana

@@ -1,0 +1,460 @@
+# Volcano Rush - question bank v3 additions (imported after questions_v2.txt by Volcano Rush > Import Questions).
+# Same format:  category | level | question | RIGHT answer | wrong | wrong | wrong
+# level: 0 = easy, 1 = medium, 2 = hard.  Answers are shuffled at import.
+# category "math" = logic questions: the math tile mixes them with the generated calculations.
+# No accents or special symbols (the game fonts do not have all of them).
+
+# ===== A. Algeria: history =====
+general|1|Which Numidian king, an ally of Rome against Carthage, united Numidia?|Massinissa|Jugurtha|Juba II|Syphax
+general|1|Which famous Christian thinker was born in Thagaste, today Souk Ahras?|Saint Augustine|Tertullian|Saint Cyprian|Origen
+general|2|Saint Augustine was bishop of Hippo Regius. What is this city called today?|Annaba|Skikda|Guelma|Tebessa
+general|2|What was the ancient name of Constantine?|Cirta|Icosium|Caesarea|Tipasa
+general|2|What was the Roman name of Algiers?|Icosium|Cirta|Lambaesis|Hippo Regius
+general|2|Cherchell, then called Caesarea, was the capital of which king of Mauretania?|Juba II|Jugurtha|Massinissa|Syphax
+general|1|Which Berber queen led the resistance in the Aures in the 7th century?|Kahina (Dihya)|Tin Hinan|Lalla Fatma N'Soumer|Zenobia
+general|1|Which woman led the resistance against the French army in Kabylia in the 1850s?|Lalla Fatma N'Soumer|Kahina|Hassiba Ben Bouali|Djamila Bouhired
+general|1|Tin Hinan is the legendary queen of which people?|The Tuareg|The Romans|The Vandals|The Phoenicians
+general|1|In which year did French troops land at Sidi Fredj, near Algiers?|1830|1848|1798|1871
+general|2|Who ruled Algiers when the French army arrived in 1830?|Dey Hussein|Khayr ad-Din Barbarossa|Ahmed Bey|Salah Rais
+general|2|In 1827, Dey Hussein struck the French consul with which object?|A fly whisk|A sword|A book|A walking stick
+general|1|Which brothers, famous corsairs, brought Algiers under Ottoman protection in the 16th century?|The Barbarossa brothers|The Medici brothers|The Wright brothers|The Grimm brothers
+general|2|Which bey defended Constantine against the French army until the city fell in 1837?|Ahmed Bey|Emir Abdelkader|Cheikh El Mokrani|Cheikh Bouamama
+general|2|Who led the great uprising of 1871 together with Cheikh El Haddad?|Cheikh El Mokrani|Emir Abdelkader|Ahmed Bey|Messali Hadj
+general|1|On which date did the massacres of Setif, Guelma and Kherrata begin?|8 May 1945|1 November 1954|5 July 1962|17 October 1961
+general|0|On which date is Algeria's Independence Day celebrated?|5 July|1 November|19 March|8 May
+general|2|Which date, the day of the 1962 ceasefire, is Victory Day in Algeria?|19 March|5 July|1 November|20 August
+general|2|In which region did the Soummam Congress of the FLN take place in 1956?|Kabylia|The Aures|The Sahara|Oranie
+general|2|Which of these men was one of the six leaders who launched the Revolution on 1 November 1954?|Larbi Ben M'hidi|Ferhat Abbas|Messali Hadj|Abdelhamid Ben Badis
+general|2|Which young woman, a hero of the Battle of Algiers, died in the Casbah with Ali La Pointe in 1957?|Hassiba Ben Bouali|Djamila Bouhired|Lalla Fatma N'Soumer|Zohra Drif
+general|1|Djamila Bouhired is a famous hero of which struggle?|The Algerian War of Independence|The Second World War|The Arab Spring|The 1871 uprising
+general|2|Which leader of the North African Star is often called the father of Algerian nationalism?|Messali Hadj|Ferhat Abbas|Ahmed Ben Bella|Abdelhamid Ben Badis
+general|2|Who was the first president of the Provisional Government of the Algerian Republic in 1958?|Ferhat Abbas|Benyoucef Benkhedda|Ahmed Ben Bella|Krim Belkacem
+general|2|What was the "Morice Line" during the Algerian War?|An electrified fence along the borders|A railway across the Sahara|A secret radio channel|A line of forts on the coast
+general|1|Which Algerian president governed from 1965 to 1978?|Houari Boumediene|Ahmed Ben Bella|Chadli Bendjedid|Liamine Zeroual
+general|2|Which Algerian president was assassinated in Annaba in 1992?|Mohamed Boudiaf|Houari Boumediene|Chadli Bendjedid|Ahmed Ben Bella
+general|2|In which year did Algeria join the United Nations?|1962|1954|1970|1945
+general|1|Which oil organisation did Algeria join in 1969?|OPEC|NATO|ASEAN|The Commonwealth
+general|2|Which Algerian city, then called El Asnam, was destroyed by an earthquake in 1980?|Chlef|Boumerdes|Oran|Setif
+general|2|The strong earthquake of May 2003 near Algiers had its centre near which city?|Boumerdes|Chlef|Bejaia|Blida
+general|2|What was the name of Algeria's first satellite, launched in 2002?|Alsat-1|Nilesat-1|Arabsat-1|Sputnik-1
+
+# ===== A. Algeria: heritage and monuments =====
+general|1|Which Roman city of the Setif province is famous for its mosaics and is a UNESCO site?|Djemila|Timgad|Tipasa|Lambaesis
+general|2|Which UNESCO site west of Algiers has Punic, Roman and Mauretanian ruins by the sea?|Tipasa|Timgad|Djemila|Tebessa
+general|1|Which Algerian UNESCO site is famous for thousands of prehistoric rock paintings in the Sahara?|Tassili n'Ajjer|M'zab Valley|Djemila|Kalaa of Beni Hammad
+general|2|The Kalaa of Beni Hammad, a UNESCO site, was the first capital of which dynasty?|The Hammadids|The Almohads|The Ottomans|The Fatimids
+general|2|The "Tomb of the Christian Woman" near Tipasa is believed to be the tomb of which royal couple?|Juba II and Cleopatra Selene|Massinissa and Sophonisba|Syphax and his queen|Jugurtha and his wife
+general|2|The Medracen, near Batna, is an ancient monument of which kind?|A Numidian royal tomb|A Roman temple|An Ottoman palace|A French fort
+general|0|In which city is the Martyrs' Memorial, Maqam Echahid?|Algiers|Oran|Setif|Batna
+general|1|The Santa Cruz fort and chapel overlook which Algerian city?|Oran|Algiers|Annaba|Mostaganem
+general|1|The Ketchaoua Mosque is in the Casbah of which city?|Algiers|Constantine|Oran|Tlemcen
+general|2|The Emir Abdelkader Mosque, one of the largest in Africa, is in which city?|Constantine|Algiers|Oran|Batna
+general|1|The basilica of Notre-Dame d'Afrique overlooks which city?|Algiers|Oran|Annaba|Constantine
+general|2|The Basilica of Saint Augustine stands on a hill above which city?|Annaba|Souk Ahras|Constantine|Tipasa
+general|1|The Ain El Fouara fountain is a famous symbol of which city?|Setif|Blida|Medea|Tlemcen
+general|2|In which mountains is the Assekrem, where Charles de Foucauld built his hermitage?|The Ahaggar|The Djurdjura|The Aures|The Ouarsenis
+general|2|In which fortress, near today's Tiaret, did Ibn Khaldun write his Muqaddimah?|Qalat Ibn Salama|The Alhambra|The Mansourah fortress|The Santa Cruz fort
+
+# ===== A. Algeria: geography and cities =====
+general|0|Which sea borders the north of Algeria?|The Mediterranean Sea|The Red Sea|The Black Sea|The Caspian Sea
+general|0|Which mountain range crosses northern Algeria?|The Atlas|The Alps|The Andes|The Himalayas
+general|1|Which Algerian city is called "the city of a thousand domes"?|El Oued|Ghardaia|Biskra|Tamanrasset
+general|1|Which city is called "the Queen of the Ziban" and is famous for its dates?|Biskra|El Oued|Ouargla|Bechar
+general|1|Which Algerian city, a former Zianid capital, is called "the pearl of the Maghreb"?|Tlemcen|Oran|Bejaia|Mostaganem
+general|1|Which Saharan city is the capital of the Ahaggar region?|Tamanrasset|Djanet|Adrar|In Salah
+general|2|Djanet is the gateway to which famous plateau?|Tassili n'Ajjer|Ahaggar|Aures|Djurdjura
+general|2|In which mountain range is Lalla Khedidja, the highest peak of Kabylia?|Djurdjura|Aures|Ahaggar|Ouarsenis
+general|2|What is the lowest point of Algeria, about 40 m below sea level?|Chott Melrhir|Chott Ech Chergui|Lake Oubeira|The Sebkha of Oran
+general|1|Which of these countries does NOT share a border with Algeria?|Egypt|Tunisia|Mali|Niger
+general|2|Mount Gouraya overlooks which Algerian city?|Bejaia|Skikda|Jijel|Annaba
+general|1|Which Algerian city is nicknamed "the city of roses"?|Blida|Tlemcen|Oran|Tizi Ouzou
+general|1|Which Algerian city is nicknamed "El Bahdja" and "the White"?|Algiers|Oran|Bejaia|Annaba
+general|2|Which Saharan oasis is called "the Red Oasis" for the colour of its buildings?|Timimoun|Biskra|El Oued|Touggourt
+general|2|The Lalla Setti plateau overlooks which city?|Tlemcen|Oran|Medea|Setif
+general|2|Which town in the Sahara is the centre of Algeria's biggest oil field?|Hassi Messaoud|Hassi R'Mel|Arzew|Touggourt
+general|2|Which large Algerian gas field lies near Laghouat?|Hassi R'Mel|Hassi Messaoud|In Amenas|Arzew
+general|1|Which Algerian city hosted the Mediterranean Games in 2022?|Oran|Algiers|Annaba|Constantine
+general|1|The big Olympic stadium of Algiers is named after which date?|5 July 1962|1 November 1954|19 March 1962|8 May 1945
+
+# ===== A. Algeria: languages, traditions and food =====
+general|1|Kabyle, Chaoui and Mozabite are all varieties of which language?|Tamazight (Berber)|Arabic|Turkish|Latin
+general|1|Since 2016, Tamazight has been an official language of Algeria together with which language?|Arabic|French|English|Turkish
+general|1|On which date is Yennayer, the Amazigh New Year, celebrated in Algeria?|12 January|1 January|21 March|1 November
+general|1|What is the name of the traditional Berber alphabet?|Tifinagh|Cyrillic|Hangul|Ogham
+general|0|In Kabyle, what does "Azul" mean?|Hello|Goodbye|Thank you|Sorry
+general|0|In Algerian Darija, what does "bezzaf" mean?|A lot|A little|Tomorrow|Quickly
+general|0|In Algerian Darija, what does "drahem" mean?|Money|Water|Bread|Friends
+general|0|In Algerian Darija, what does "khobz" mean?|Bread|Milk|Tea|Salt
+general|1|In Algerian Darija, what does "mazal" mean?|Not yet / still|Already|Never|Always
+general|1|What is "chakhchoukha"?|Torn flatbread cooked in a sauce|A traditional dance|A musical instrument|A wedding dress
+general|1|What is "rechta", a dish from Algiers?|Thin homemade noodles|Fried sardines|A honey pastry|Meat skewers
+general|0|Which soup is traditionally eaten in Algeria during Ramadan?|Chorba|Gazpacho|Minestrone|Borscht
+general|0|With what is "makrout" usually filled?|Dates|Cheese|Meat|Chocolate
+general|2|What is the main ingredient of the sweet "kalb el louz"?|Semolina|Rice|Potatoes|Corn
+general|1|What is "mhadjeb"?|A thin folded flatbread with a filling|A milk dessert|A lentil soup|A grilled fish
+general|1|Garantita, a street food from Oran, is made with which flour?|Chickpea flour|Rice flour|Corn flour|Almond flour
+general|1|What is the long hooded wool cloak worn by men in Algeria?|The burnous|The karakou|The haik|The chechia
+general|2|The karakou, an embroidered velvet outfit, comes from which city?|Algiers|Tamanrasset|Ghardaia|Biskra
+general|1|What is the "haik"?|A white veil worn by women|A drum|A cake|A hat
+general|0|Before a traditional wedding, the bride's hands are decorated with what?|Henna|Gold paint|Ink|Flour
+general|1|Which drink do the Tuareg serve in three glasses, each sweeter than the last?|Green tea with mint|Black coffee|Hot chocolate|Milk with honey
+general|1|What is the "fantasia" shown at Algerian festivals?|Riders charging and firing rifles|Camel races at night|Fire dancers|A drum contest
+general|2|What is the "imzad" of the Tuareg?|A one-string violin played by women|A war dance|A desert dish|A silver jewel
+general|2|The Sebeiba, a Tuareg festival listed by UNESCO, takes place in which oasis?|Djanet|Biskra|Timimoun|El Oued
+general|2|What is a "zerda" in Algerian tradition?|A festive meal shared near a saint's shrine|A wedding dress|A music style|A kind of bread
+general|0|What animal is the fennec, the symbol of the Algerian team?|A small desert fox|A falcon|A camel|A lion
+general|0|What is Algeria's national airline?|Air Algerie|Royal Air Maroc|Tunisair|EgyptAir
+general|1|Which Algerian company produces the country's oil and gas?|Sonatrach|Algerie Poste|Mobilis|Air Algerie
+general|2|What is the international phone code of Algeria?|+213|+212|+216|+218
+general|1|What is Algeria's internet domain ending?|.dz|.al|.ag|.ar
+general|2|Where do the letters "DZ" for Algeria come from?|"Dzayer", the local name of Algeria|"Desert Zone"|"Dinar Zone"|"Deep Zenith"
+
+# ===== A. Algeria: music, arts, ideas and famous people =====
+general|1|Which music style is Dahmane El Harrachi known for?|Chaabi|Rai|Gnawa|Malouf
+general|2|Which famous song by Dahmane El Harrachi was later sung by Rachid Taha?|Ya Rayah|Didi|Aicha|Abdel Kader
+general|2|Which Khaled song, released in 1996, was written by Jean-Jacques Goldman?|Aicha|Didi|C'est la vie|Ya Rayah
+general|2|Which singer, called "the Prince of Rai", was killed in Oran in 1994?|Cheb Hasni|Cheb Mami|Rachid Taha|Cheb Bilal
+general|2|Who is considered the father of chaabi music, born in the Casbah of Algiers?|El Hadj M'hamed El Anka|Dahmane El Harrachi|Cheikh El Hasnaoui|Amar Ezzahi
+general|1|Which Kabyle singer made the song "A Vava Inouva" famous around the world?|Idir|Lounes Matoub|Lounis Ait Menguellet|Cherifa
+general|2|Which Algerian writer wrote "La Grande Maison" and "L'Incendie"?|Mohammed Dib|Kateb Yacine|Mouloud Mammeri|Rachid Boudjedra
+general|2|Which Algerian writer was elected to the Academie francaise in 2005?|Assia Djebar|Yasmina Khadra|Kamel Daoud|Boualem Sansal
+general|2|"Yasmina Khadra" is the pen name of a writer who was first...?|An army officer|A football player|A doctor|A pilot
+general|2|Which novel by Mouloud Feraoun tells the childhood of a poor Kabyle boy?|Le Fils du pauvre|Nedjma|L'Etranger|La Colline oubliee
+general|2|Which Algerian writer won the Prix Goncourt in 2024 with the novel "Houris"?|Kamel Daoud|Yasmina Khadra|Boualem Sansal|Assia Djebar
+general|2|Who founded the Association of Algerian Muslim Ulema in 1931?|Abdelhamid Ben Badis|Messali Hadj|Ferhat Abbas|Malek Bennabi
+general|2|In Algeria, 16 April, the day Ben Badis died, is celebrated as which day?|Knowledge Day|Independence Day|Labour Day|Youth Day
+general|2|Which Algerian thinker wrote about the "colonisability" of peoples?|Malek Bennabi|Frantz Fanon|Ibn Khaldun|Mohammed Arkoun
+general|2|Which psychiatrist, author of "The Wretched of the Earth", supported the Algerian revolution?|Frantz Fanon|Albert Camus|Jean-Paul Sartre|Malek Bennabi
+general|2|Which Italian mathematician learned Arabic numerals as a boy in Bejaia?|Fibonacci|Galileo|Pythagoras|Descartes
+general|1|Which famous fashion designer was born in Oran in 1936?|Yves Saint Laurent|Christian Dior|Coco Chanel|Pierre Cardin
+general|2|Who directed the famous 1966 film "The Battle of Algiers"?|Gillo Pontecorvo|Federico Fellini|Mohammed Lakhdar-Hamina|Costa-Gavras
+general|2|Which Algerian film won the Palme d'Or at the Cannes Festival in 1975?|Chronicle of the Years of Fire|The Battle of Algiers|Omar Gatlato|Days of Glory
+
+# ===== A. Algeria: sports =====
+sports|2|In 2021, Algeria won the FIFA Arab Cup by beating which team in the final?|Tunisia|Morocco|Qatar|Egypt
+sports|2|Which player of Algerian origin won the Ballon d'Or in 2022?|Karim Benzema|Riyad Mahrez|Zinedine Zidane|Kylian Mbappe
+
+# ===== B. Science, technology and AI =====
+science|0|What does "AI" stand for?|Artificial Intelligence|Automatic Internet|Advanced Input|Analog Interface
+science|0|Which company created the chatbot ChatGPT?|OpenAI|Google|Meta|Microsoft
+science|1|Which company makes the AI assistant called Claude?|Anthropic|OpenAI|Google|Apple
+science|1|What is "machine learning"?|Computers learning patterns from data|Building machines by hand|Repairing robots|Typing very fast
+science|1|Which AI program beat the Go champion Lee Sedol in 2016?|AlphaGo|Deep Blue|Watson|Siri
+science|1|Which IBM computer beat chess champion Garry Kasparov in 1997?|Deep Blue|Watson|AlphaZero|HAL 9000
+science|1|Which British scientist helped break the Enigma code and is a father of computer science?|Alan Turing|Charles Babbage|Bill Gates|Tim Berners-Lee
+science|1|What is the name of the test that checks if a machine can talk like a human?|The Turing test|The Captcha test|The Babbage test|The Newton test
+science|0|Which programming language has a snake as its symbol?|Python|Java|Ruby|Rust
+science|0|How many bits are there in one byte?|8|4|10|16
+science|2|In the binary convention, how many bytes are there in one kilobyte?|1024|1000|512|2048
+science|2|Who wrote the first computer program, for Babbage's Analytical Engine?|Ada Lovelace|Grace Hopper|Marie Curie|Hedy Lamarr
+science|0|What is a "bug" in programming?|An error in a program|A very fast computer|A small keyboard|A computer screen
+science|0|What does Wi-Fi let devices do?|Connect to a network without cables|Charge without cables|Print in colour|Cool their processor
+science|1|What does a GPU mainly compute?|Images and graphics|Sounds|Electricity|Temperature
+science|1|What is a URL?|A web address|A file format|A kind of cable|An email
+science|1|What is the binary number 101 in decimal?|5|3|6|101
+science|0|Which company makes the Android operating system?|Google|Apple|Microsoft|Samsung
+science|1|What does GPS stand for?|Global Positioning System|General Phone Service|Global Power Source|Ground Path Scanner
+science|1|What does HTML stand for?|HyperText Markup Language|High Tech Modern Language|Home Tool Markup Language|Hyper Transfer Main Link
+science|1|Which bird can fly backwards?|The hummingbird|The eagle|The pigeon|The parrot
+science|1|What does a camel store in its hump?|Fat|Water|Milk|Air
+science|2|Which continent has no wild reptiles and no native ants?|Antarctica|Europe|Australia|South America
+science|2|Which scholar wrote "The Canon of Medicine"?|Ibn Sina (Avicenna)|Ibn Rushd (Averroes)|Al-Razi|Ibn Battuta
+science|2|Who discovered radioactivity in 1896?|Henri Becquerel|Marie Curie|Ernest Rutherford|Wilhelm Rontgen
+science|2|Who first saw bacteria with a microscope he built himself?|Antonie van Leeuwenhoek|Louis Pasteur|Robert Koch|Isaac Newton
+science|1|What did the Wright brothers fly for the first time in 1903?|A powered airplane|A hot-air balloon|A helicopter|A rocket
+science|1|Who invented the printing press with movable type in Europe, around 1440?|Johannes Gutenberg|Leonardo da Vinci|Isaac Newton|Galileo Galilei
+science|1|Who received the first patent for the telephone, in 1876?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi
+science|2|Why does popcorn pop?|The water inside turns into steam|Air enters from outside|The oil gets inside the kernel|The salt reacts with the heat
+science|1|Why do onions make people cry?|They release a gas that irritates the eyes|They contain a lot of salt|Their smell is sad|Their juice is very hot
+science|2|What colour is the skin under a polar bear's white fur?|Black|White|Pink|Yellow
+
+# ===== B. Volcanoes (the world of Volcano Rush) =====
+science|0|What is at the top of most volcanoes?|A crater|A glacier|A delta|A geyser
+science|1|What is the "Ring of Fire"?|A ring of volcanoes around the Pacific Ocean|A volcano in Hawaii|A sun storm|A circle of lava lakes in Africa
+science|2|Which volcano made one of the loudest sounds ever recorded when it erupted in 1883?|Krakatoa|Vesuvius|Etna|Mount Fuji
+science|2|Which is the largest active volcano on Earth, in Hawaii?|Mauna Loa|Kilauea|Mauna Kea|Haleakala
+science|1|Which island country is famous for its volcanoes, geysers and Eyjafjallajokull?|Iceland|Ireland|Greenland|New Zealand
+
+# ===== B. World geography =====
+general|1|Mount Everest lies on the border between Nepal and which country?|China|India|Bhutan|Pakistan
+general|2|Which African country is called "the land of a thousand hills"?|Rwanda|Kenya|Ethiopia|Uganda
+general|1|Which strait separates Spain from Morocco?|The Strait of Gibraltar|The Bosphorus|The Strait of Hormuz|The Strait of Messina
+general|2|Which is the driest non-polar desert in the world?|The Atacama|The Sahara|The Gobi|The Kalahari
+general|2|Lake Victoria is shared by Uganda, Tanzania and which other country?|Kenya|Rwanda|Ethiopia|Sudan
+general|2|Which country was called Siam until 1939?|Thailand|Cambodia|Myanmar|Laos
+
+# ===== B. World history =====
+general|0|Who became South Africa's first president elected by all its people, in 1994?|Nelson Mandela|Desmond Tutu|Thabo Mbeki|Jacob Zuma
+general|1|Which of the Seven Wonders of the Ancient World still stands today?|The Great Pyramid of Giza|The Colossus of Rhodes|The Hanging Gardens of Babylon|The Lighthouse of Alexandria
+general|1|Which civilisation built Machu Picchu?|The Incas|The Aztecs|The Maya|The Romans
+general|2|Who was the first emperor of Rome?|Augustus|Julius Caesar|Nero|Constantine
+general|2|Which empire was ruled from Constantinople for more than 1000 years?|The Byzantine Empire|The Roman Republic|The Mongol Empire|The Persian Empire
+general|2|Which city of Al-Andalus was the capital of the Umayyad caliphate in Europe?|Cordoba|Granada|Seville|Toledo
+general|2|Which ship carried the Pilgrims to America in 1620?|The Mayflower|The Santa Maria|The Victory|The Beagle
+general|0|During the Cold War, the USA was opposed to which country?|The Soviet Union|Japan|Brazil|Australia
+general|2|Which ruler of the Mali Empire became famous for his huge wealth?|Mansa Musa|Sundiata Keita|Askia Mohammed|Sonni Ali
+general|2|Which city was founded in 762 as the capital of the Abbasid Caliphate?|Baghdad|Damascus|Cairo|Kairouan
+general|2|Which treaty, signed in 1992, created the European Union?|The Maastricht Treaty|The Treaty of Rome|The Treaty of Versailles|The Lisbon Treaty
+
+# ===== B. Cinema, series, music and games =====
+general|1|Which film has the famous line "I'll be back"?|The Terminator|Titanic|Star Wars|Rocky
+general|0|In which film series do children go to the school of Hogwarts?|Harry Potter|The Lord of the Rings|Narnia|Star Wars
+general|1|Which studio made "Toy Story", the first fully computer-animated feature film?|Pixar|DreamWorks|Studio Ghibli|Warner Bros
+general|1|Who directed "Titanic" and "Avatar"?|James Cameron|Steven Spielberg|Christopher Nolan|George Lucas
+general|0|In "The Lion King", what is the name of Simba's father?|Mufasa|Scar|Rafiki|Timon
+general|1|Which TV series takes place in the land of Westeros?|Game of Thrones|The Witcher|Vikings|The Crown
+general|1|Which series follows Walter White, a chemistry teacher?|Breaking Bad|The Wire|Lost|Dexter
+general|0|In which country was the series "Squid Game" made?|South Korea|Japan|China|Thailand
+general|1|Which Spanish series shows robbers wearing Dali masks?|Money Heist|Elite|Narcos|Dark
+general|0|What is the name of the snowman in "Frozen"?|Olaf|Sven|Kristoff|Hans
+general|1|Which band sang "Bohemian Rhapsody"?|Queen|The Beatles|ABBA|Coldplay
+general|0|Who is called "the King of Pop"?|Michael Jackson|Elvis Presley|Prince|Stevie Wonder
+general|0|Which instrument usually has 88 keys?|The piano|The accordion|The organ pipe|The xylophone
+general|2|Which Egyptian singer was called "the Star of the East"?|Umm Kulthum|Fairuz|Warda|Dalida
+general|2|Which Lebanese singer is famous for the song "Li Beirut"?|Fairuz|Umm Kulthum|Nancy Ajram|Majida El Roumi
+general|0|Which company created the video game character Mario?|Nintendo|Sony|Sega|Microsoft
+general|0|In which video game do players build worlds with blocks?|Minecraft|Tetris|Pac-Man|FIFA
+general|2|Which is the best-selling video game of all time?|Minecraft|Tetris|GTA V|Wii Sports
+
+# ===== B. Sports =====
+sports|0|What sport is the Tour de France?|Cycling|Running|Car racing|Horse riding
+sports|1|Which sport do the Harlem Globetrotters play?|Basketball|Baseball|Football|Ice hockey
+
+# ===== D. Fun and surprising =====
+general|1|If 2 is company and 3 is a crowd, what are 4 and 5?|9|A party|A team|A family
+general|0|Which animal is famous for its "laugh"?|The hyena|The parrot|The monkey|The donkey
+general|0|What do pandas eat most of the time?|Bamboo|Fish|Honey|Fruit
+general|1|Which food can stay good for thousands of years, like jars found in Egyptian tombs?|Honey|Bread|Cheese|Dates
+general|2|Which animal has fingerprints very close to human ones?|The koala|The dog|The cat|The elephant
+general|2|How long can a goldfish really remember things?|Several months|3 seconds|1 minute|1 day
+general|1|In English, which day of the week is named after the Moon?|Monday|Sunday|Saturday|Wednesday
+general|1|How many dots are there in total on a normal six-sided die?|21|18|24|36
+general|1|On a normal die, opposite faces always add up to...?|7|6|8|12
+general|1|Which letter is the most used in English?|E|A|T|S
+general|1|What do we call a word that reads the same backwards, like "level"?|A palindrome|An anagram|A synonym|An acronym
+general|1|Which of these words is a palindrome?|Kayak|Kebab|Lemon|Robot
+general|2|What do snakes mainly use their tongue for?|Smelling|Tasting food|Hearing|Seeing in the dark
+general|1|Which animal can sleep up to 20 hours a day?|The koala|The lion|The dog|The horse
+general|1|What is the name of the fear of spiders?|Arachnophobia|Claustrophobia|Acrophobia|Agoraphobia
+general|2|What colour is a giraffe's tongue?|Dark purple|Pink|Red|Green
+general|1|How many hours are there in one week?|168|144|172|160
+general|0|Which superhero is called "the Dark Knight"?|Batman|Superman|Spider-Man|Iron Man
+general|0|Which superhero carries a round shield with a star on it?|Captain America|Thor|Hulk|Black Panther
+general|1|What is Spider-Man's real name?|Peter Parker|Bruce Wayne|Clark Kent|Tony Stark
+general|1|What is the name of Mickey Mouse's dog?|Pluto|Goofy|Snoopy|Rex
+general|0|What does Popeye eat to become strong?|Spinach|Carrots|Bananas|Bread
+general|0|Which yellow cartoon family lives in Springfield?|The Simpsons|The Flintstones|The Griffins|The Smurfs
+general|1|In Monopoly, how much money do you collect when you pass "Go"?|200|100|500|50
+general|0|Which animal is said to never forget?|The elephant|The goldfish|The cat|The owl
+general|2|Which letter does not appear in the name of any US state?|Q|Z|X|J
+general|0|What is the name of the famous cube puzzle with coloured faces?|The Rubik's Cube|The Tetris Cube|The Lego Cube|The Magic Square
+general|0|In "Tom and Jerry", which one is the mouse?|Jerry|Tom|Spike|Butch
+general|2|What is a group of crows called?|A murder|A pride|A school|A gaggle
+general|2|Which animal sleeps with only one half of its brain at a time?|The dolphin|The cow|The rabbit|The frog
+general|1|You are in a dark room with a candle, a gas lamp and a fireplace, and one match. What do you light first?|The match|The candle|The gas lamp|The fireplace
+general|0|What can you hold in your right hand but never in your left hand?|Your left elbow|A cup|A pen|A coin
+
+# ===== E. Hard questions =====
+science|2|Which metal has the highest melting point?|Tungsten|Iron|Gold|Titanium
+science|2|Which particle of the atom has no electric charge?|The neutron|The proton|The electron|The ion
+science|2|Which organ uses about 20 % of the body's energy?|The brain|The heart|The liver|The lungs
+science|2|Which mathematician proved Fermat's Last Theorem in 1994?|Andrew Wiles|Alan Turing|John Nash|Grigori Perelman
+general|2|Who wrote "One Hundred Years of Solitude"?|Gabriel Garcia Marquez|Jorge Luis Borges|Pablo Neruda|Isabel Allende
+general|1|Which painter cut off part of his own ear in 1888?|Vincent van Gogh|Pablo Picasso|Claude Monet|Salvador Dali
+general|2|In which year was the United Nations founded?|1945|1919|1950|1939
+general|2|Which empire built the city of Timbuktu's great libraries and mosques in the 14th century?|The Mali Empire|The Ottoman Empire|The Roman Empire|The Mughal Empire
+general|2|Which scientist is the only person to win Nobel Prizes in two different sciences?|Marie Curie|Albert Einstein|Linus Pauling|Niels Bohr
+general|2|What is the longest river entirely inside one country?|The Yangtze|The Mississippi|The Volga|The Nile
+
+# ===== C. Logic, riddles and smart calculations (math tile) =====
+math|2|A brick weighs 1 kg plus half a brick. How much does one brick weigh?|2 kg|1.5 kg|1 kg|3 kg
+math|1|What comes next?  1, 1, 2, 3, 5, 8, ?|13|11|12|15
+math|2|What comes next?  2, 6, 12, 20, 30, ?|42|40|36|44
+math|2|What comes next?  J, F, M, A, M, J, ?|J|A|S|M
+math|1|What comes next?  M, T, W, T, F, ?|S|M|T|F
+math|2|What comes next?  O, T, T, F, F, S, S, ?|E|N|T|O
+math|1|Yasmine is older than Karim, and Karim is older than Lina. Is Lina older than Yasmine?|No|Yes|They are the same age|We cannot know
+math|2|A clock shows 3:15. What is the angle between its two hands?|7.5 degrees|0 degrees|15 degrees|90 degrees
+math|1|A farmer has 15 sheep. All but 8 run away. How many sheep are left?|8|7|15|0
+math|1|Which is bigger: 6 x 6 or 5 x 7?|6 x 6|5 x 7|They are equal|We cannot know
+math|1|I am a number. Multiply me by 4, add 6, and you get 30. What number am I?|6|4|7|9
+math|1|What runs but never walks, and has a mouth but never talks?|A river|A clock|A car|A dog
+math|1|There are 3 apples and you take away 2. How many apples do you have?|2|1|3|0
+math|1|What is the smallest prime number?|2|1|3|0
+math|1|Which prime number comes right after 7?|11|9|13|10
+math|1|2 pens cost 30 DA. How much do 7 pens cost?|105 DA|90 DA|120 DA|210 DA
+math|1|A train leaves at 9:45 and the trip lasts 2 hours 30 minutes. When does it arrive?|12:15|11:15|12:45|12:05
+math|1|Today is Monday. What day will it be in 10 days?|Thursday|Wednesday|Friday|Monday
+math|2|The day before yesterday was Friday. What day is tomorrow?|Monday|Sunday|Tuesday|Saturday
+math|1|Five birds sit on a wire. A loud firework explodes next to them. How many birds stay on the wire?|None|4|5|1
+math|2|How many squares of all sizes are there on a chessboard?|204|64|128|256
+math|1|How many edges does a cube have?|12|8|6|24
+math|2|A snail climbs a 10 m wall: 3 m up each day, 2 m down each night. On which day does it reach the top?|Day 8|Day 10|Day 7|Day 9
+math|2|Water lilies double their area every day and cover a lake on day 30. On which day was half of the lake covered?|Day 29|Day 15|Day 20|Day 28
+math|2|How many times do the hour and minute hands overlap in 12 hours?|11|12|24|10
+math|2|Divide 30 by one half, then add 10. What is the result?|70|25|40|50
+math|2|A father is 4 times as old as his son. In 20 years he will be twice as old. How old is the son now?|10|5|15|20
+math|1|Amine finished before Bilal but after Chahra. Who finished first of the three?|Chahra|Amine|Bilal|We cannot know
+math|2|Three boxes are labelled "Red", "Blue" and "Mixed", and every label is wrong. From which box should you take one ball to fix all the labels?|The "Mixed" box|The "Red" box|The "Blue" box|Any box
+math|2|A rope ladder hangs from a ship, its last rung touching the water. The tide rises 1 m. How many rungs are under water?|None, the ship rises too|1|4|10
+math|1|What comes next?  Z, X, V, T, ?|R|S|Q|P
+math|0|Which shape has no corners?|A circle|A square|A triangle|A star
+math|2|You write all the numbers from 1 to 100. How many times do you write the digit 9?|20|10|11|19
+math|2|In a family, each boy has as many brothers as sisters, and each girl has twice as many brothers as sisters. How many children are there?|7|5|6|8
+math|1|What is the sum of all the numbers from 1 to 10?|55|50|45|100
+math|0|A digital clock shows 12:34. How many minutes until it shows 13:00?|26|34|36|16
+math|2|What is the product of all the digits from 0 to 9?|0|362880|45|3628800
+math|1|What comes next?  1, 3, 6, 10, 15, ?|21|20|25|18
+math|1|What comes next?  100, 50, 25, 12.5, ?|6.25|6|10|5
+math|2|What comes next?  A, C, F, J, O, ?|U|T|V|S
+math|1|What comes next?  2, 3, 5, 7, 11, 13, ?|17|15|19|16
+math|1|What comes next?  1, 2, 4, 7, 11, 16, ?|22|21|20|32
+math|1|What comes next?  1, 8, 27, 64, ?|125|100|81|216
+math|0|Which number is missing?  4, 8, ?, 16, 20|12|10|14|13
+math|2|A drawer holds many red socks and many blue socks. In the dark, how many socks must you take to be sure to have a pair of the same colour?|3|2|4|5
+math|2|A father and his son are in a car crash. The surgeon says: "I cannot operate, he is my son!" How is this possible?|The surgeon is his mother|The surgeon is his uncle|The father survived|It is impossible
+math|1|What is always in front of you but cannot be seen?|The future|The wind|The air|Your nose
+math|0|What comes once in a minute, twice in a moment, but never in a thousand years?|The letter M|The time|The wind|A second
+math|1|A boy is 10. His sister is half his age. When he is 30, how old will she be?|25|15|20|35
+math|2|Two fathers and two sons go fishing. Each catches one fish, and they catch 3 fish in all. How is it possible?|They are a grandfather, a father and a son|One fish escaped|One of them did not fish|It is impossible
+math|1|How many 9s are there between 1 and 50?|5|4|6|9
+math|2|Which number is the odd one out?  16, 25, 36, 48, 64|48|16|36|64
+math|2|What comes next?  3, 4, 7, 11, 18, 29, ?|47|40|43|58
+math|1|A bus has 20 passengers. 8 get off and 5 get on. How many passengers are on the bus now?|17|13|23|12
+
+# ===== v3 extra: Algeria =====
+general|0|What colour are the crescent and the star on the Algerian flag?|Red|Green|White|Yellow
+general|2|ESI, the national higher school of computer science, is in which district of Algiers?|Oued Smar|Bab Ezzouar|Hydra|El Biar
+general|1|In which city is the big science university USTHB (Houari Boumediene)?|Algiers|Oran|Setif|Constantine
+general|2|Which river flows through the deep gorges of Constantine?|The Rhumel|The Chelif|The Seybouse|The Soummam
+general|1|What is Algerian "bourek"?|A thin pastry roll filled with meat|A lentil soup|A honey cake|A milk drink
+general|1|What is "baghrir"?|A spongy pancake full of little holes|A couscous with fish|A stuffed pepper|A date cake
+general|2|What is "tamina", served to celebrate a birth?|Roasted semolina with butter and honey|A soup with lamb|A mint tea|A chickpea salad
+general|1|What is "lben"?|Fermented milk|Orange juice|Mint tea|Date syrup
+general|2|What is "trida", a dish from Constantine?|Small squares of pasta in sauce|Fried fish|A pancake|A stuffed bread
+general|2|In Algerian cooking, what is "dolma"?|Vegetables stuffed with minced meat|A semolina cake|A pastry with honey|A bean soup
+general|1|In Algerian Darija, what does "sahit" mean?|Thank you|Goodbye|Sorry|Hurry up
+general|1|In Algerian Darija, what does "wach rak?" mean?|How are you?|Where are you going?|What time is it?|What is your name?
+general|1|In Kabyle, what does "tanemmirt" mean?|Thank you|Hello|Goodbye|Welcome
+general|1|What is the "derbouka"?|A goblet-shaped drum|A flute|A carpet|A sweet
+general|2|What is the "gasba" of the Aures and the high plains?|A reed flute|A drum|A dance|A tent
+general|2|What is the "mandole", heard in chaabi music?|A string instrument like a big mandolin|A drum|A flute|A singing style
+general|1|Which Algerian singer is called "the Queen of Rai"?|Cheikha Rimitti|Warda|Souad Massi|Biyouna
+general|2|Which Algerian singer, famous across the Arab world, was nicknamed "the Algerian Rose"?|Warda|Fairuz|Cheikha Rimitti|Souad Massi
+general|2|Which Algerian artist is famous for his miniatures and illuminations?|Mohammed Racim|M'hamed Issiakhem|Kateb Yacine|Mohammed Dib
+general|2|Baya Mahieddine was a famous Algerian...?|Painter|Singer|Footballer|Pilot
+general|1|Which actor played the famous TV detective "Inspecteur Tahar"?|Hadj Abderrahmane|Rouiched|Athmane Ariouet|Salah Aougrout
+sports|2|Which Algerian club won the CAF Champions League in 2014?|ES Setif|JS Kabylie|MC Alger|USM Alger
+sports|2|Who is the all-time top scorer of the Algerian national football team?|Islam Slimani|Rabah Madjer|Riyad Mahrez|Abdelhafid Tasfaout
+sports|2|Which goalkeeper was Algeria's hero against Germany at the 2014 World Cup?|Rais M'Bolhi|Lounes Gaouaoui|Azzedine Doukha|Mehdi Cerbah
+sports|2|With which club did Ismael Bennacer win the Italian league in 2022?|AC Milan|Juventus|Inter Milan|Napoli
+sports|2|Which Saudi club did Riyad Mahrez join in 2023?|Al-Ahli|Al-Hilal|Al-Nassr|Al-Ittihad
+
+# ===== v3 extra: technology =====
+science|1|What does "RAM" stand for?|Random Access Memory|Rapid Action Machine|Read And Modify|Remote Access Mode
+science|1|What does "USB" stand for?|Universal Serial Bus|United System Board|Universal Sound Box|Ultra Speed Bit
+science|1|Who founded Apple together with Steve Wozniak?|Steve Jobs|Bill Gates|Elon Musk|Jeff Bezos
+science|2|In which year was the first iPhone presented?|2007|2004|2010|2001
+science|2|Who invented the World Wide Web?|Tim Berners-Lee|Bill Gates|Alan Turing|Steve Jobs
+science|1|What is "phishing"?|A trick to steal passwords with fake messages|A fishing video game|A fast internet cable|A kind of computer virus cleaner
+science|2|What is the name of the computer in the film "2001: A Space Odyssey"?|HAL 9000|Skynet|Jarvis|R2-D2
+science|1|What is "open source" software?|Software whose code anyone can read and change|Software that is always free of bugs|Software made only by robots|Software that runs only online
+science|1|Which language makes web pages interactive in the browser?|JavaScript|HTML|SQL|C
+science|0|What is a "pixel"?|A tiny dot of an image on a screen|A computer virus|A kind of cable|A small keyboard
+science|0|What is a "chatbot"?|A program that chats with people|A robot that cleans|A video game|A phone charger
+
+# ===== v3 extra: nature =====
+science|1|Which animal carries its baby for about 22 months, the longest pregnancy?|The elephant|The whale|The giraffe|The horse
+science|1|Which sea animal has no brain, no heart and no bones?|The jellyfish|The octopus|The dolphin|The crab
+science|1|Which bird lays the largest eggs?|The ostrich|The eagle|The swan|The penguin
+science|2|Which sea animal can grow back a lost arm?|The starfish|The shark|The dolphin|The seal
+science|0|Which plant stores water in its thick stem in the desert?|The cactus|The rose|The palm tree|The tulip
+science|2|Who discovered the laws of planetary motion around 1609?|Johannes Kepler|Galileo Galilei|Isaac Newton|Nicolaus Copernicus
+
+# ===== v3 extra: world, fun and hard =====
+general|1|Which detective lives at 221B Baker Street?|Sherlock Holmes|Hercule Poirot|Inspector Gadget|Miss Marple
+general|0|What is the name of the green ogre of a famous animated film?|Shrek|Hulk|Grinch|Yoda
+general|1|What is the name of the little clownfish in a Pixar film?|Nemo|Dory|Marlin|Bubbles
+general|1|What is the name of Sega's fast blue hedgehog?|Sonic|Mario|Kirby|Pac-Man
+general|1|In "Aladdin", what is the name of the monkey?|Abu|Rajah|Iago|Genie
+general|2|What is Superman's home planet?|Krypton|Mars|Asgard|Vulcan
+general|0|In "Rock, Paper, Scissors", what beats rock?|Paper|Scissors|Rock|Nothing
+general|1|Which fruit has its seeds on the outside?|The strawberry|The apple|The orange|The grape
+general|1|How many minutes are there in one day?|1440|1200|1240|1400
+general|0|What is the plural of "mouse", the animal?|Mice|Mouses|Meese|Mousi
+general|2|Which university in Fez, founded in 859, is the oldest still working today?|Al-Qarawiyyin|Al-Azhar|Oxford|Bologna
+general|2|Who founded the University of Al-Qarawiyyin in Fez?|Fatima al-Fihri|Ibn Khaldun|Ibn Battuta|Harun al-Rashid
+general|2|Which empire was ruled by Suleiman the Magnificent?|The Ottoman Empire|The Mughal Empire|The Persian Empire|The Roman Empire
+general|2|Which country has the most islands in the world?|Sweden|Indonesia|Philippines|Japan
+sports|2|In cricket, how many balls are there in a normal over?|6|5|8|10
+sports|2|Which Moroccan runner has held the 1500 m world record since 1998?|Hicham El Guerrouj|Said Aouita|Noureddine Morceli|Soufiane El Bakkali
+sports|2|Which Ethiopian runner won the 1960 Olympic marathon barefoot?|Abebe Bikila|Haile Gebrselassie|Kenenisa Bekele|Mamo Wolde
+sports|1|Which footballer is nicknamed "La Pulga", the Flea?|Lionel Messi|Neymar|Luka Modric|Antoine Griezmann
+
+# ===== v3 extra: logic and riddles =====
+math|2|Which word becomes shorter when you add two letters to it?|Short|Long|Small|Tall
+math|1|You write the numbers from 1 to 20. How many times do you write the digit 1?|12|11|10|2
+math|1|Half of a number is 15. What is double that number?|60|30|45|15
+math|2|A price goes up by 10 %, then down by 10 %. Compared with the start, the price is...?|1 % lower|The same|1 % higher|10 % lower
+math|1|How many corners do 3 triangles and 2 squares have in total?|17|15|18|20
+math|2|A cyclist rides 30 km in 1 hour 30 minutes. What is the average speed?|20 km/h|30 km/h|15 km/h|25 km/h
+math|1|Which number between 50 and 100 is both a square and a cube?|64|81|100|72
+math|2|Yesterday was the day after Sunday. What day is tomorrow?|Wednesday|Tuesday|Monday|Thursday
+math|2|A clock loses 2 minutes every hour. How many minutes does it lose in one day?|48|24|36|60
+math|1|You draw both diagonals of a square. How many triangles can you count?|8|4|6|2
+math|2|Mehdi reads 12 pages a day. How many days does he need for a 150-page book?|13|12|14|15
+math|1|A rope is cut into 4 pieces. How many cuts were made?|3|4|5|2
+math|2|A 20 m fence has a post every 2 m, with a post at both ends. How many posts are there?|11|10|12|20
+math|2|There is a cat in each corner of a square room, and each cat sees 3 cats. How many cats are there?|4|12|16|3
+math|2|Ahmed is 15th from the front and 15th from the back of a line. How many people are in the line?|29|30|31|15
+math|1|How many minutes are there in two and a half hours?|150|130|250|120
+math|2|What is the smallest number that can be divided by 2, 3, 4, 5 and 6?|60|30|120|20
+math|1|What has one eye but cannot see?|A needle|A cat|An owl|A pirate
+math|1|What has many teeth but cannot bite?|A comb|A shark|A crocodile|A dog
+math|1|What breaks as soon as you say its name?|Silence|Glass|A promise|An egg
+math|1|What belongs to you, but other people use it more than you do?|Your name|Your phone|Your car|Your money
+
+# ===== v3 extra: easy questions for every category =====
+general|0|Which holiday ends the month of Ramadan?|Eid al-Fitr|Eid al-Adha|Mawlid|Yennayer
+general|0|What is the name of the holy month of fasting for Muslims?|Ramadan|Shawwal|Muharram|Rajab
+general|0|Since 2009, on which day does the weekend start in Algeria?|Friday|Thursday|Saturday|Sunday
+general|0|Which country borders Algeria to the east, on the Mediterranean coast?|Tunisia|Morocco|Libya|Egypt
+general|0|Which country borders Algeria to the west?|Morocco|Tunisia|Libya|Niger
+general|0|What is the currency of Tunisia?|The Tunisian dinar|The dirham|The euro|The pound
+general|0|What is the name of the famous clock tower in London?|Big Ben|The Shard|Tower Bridge|London Eye
+general|0|Which fruit is dried to make raisins?|Grapes|Plums|Figs|Cherries
+general|0|Which animal gives us wool?|The sheep|The cow|The goat|The horse
+general|0|In which season do many trees lose their leaves?|Autumn|Spring|Summer|Winter
+general|0|Which character says "To infinity and beyond!"?|Buzz Lightyear|Woody|Shrek|Mickey Mouse
+general|0|Which cartoon character lives in a pineapple under the sea?|SpongeBob|Patrick|Nemo|Ariel
+general|0|What food does Winnie the Pooh love most?|Honey|Cheese|Carrots|Cake
+general|0|Which brand makes small plastic building bricks for children?|LEGO|Barbie|Nintendo|Playmobil
+general|0|In which city is the leaning tower that every tourist photographs?|Pisa|Rome|Venice|Milan
+science|0|What do caterpillars turn into?|Butterflies|Bees|Spiders|Beetles
+science|0|What do fish use to breathe under water?|Gills|Lungs|Fins|Scales
+science|0|What is frozen water called?|Ice|Steam|Fog|Dew
+science|0|What do we call animals that eat only plants?|Herbivores|Carnivores|Omnivores|Predators
+science|0|Which sense do we use with our tongue?|Taste|Smell|Touch|Hearing
+science|0|What do we call a baby dog?|A puppy|A kitten|A cub|A foal
+science|0|Which animal is famous for changing its colour?|The chameleon|The rabbit|The turtle|The owl
+science|0|Which tool do we use to look at very small things?|A microscope|A telescope|A periscope|A compass
+science|0|Which African animal has black and white stripes?|The zebra|The giraffe|The leopard|The rhino
+sports|0|In which sport do you hit a yellow ball with a racket over a net, on clay or grass?|Tennis|Golf|Hockey|Cricket
+sports|0|In karate, what colour is the beginner's belt?|White|Black|Red|Brown
+sports|1|Which national team is nicknamed "the Eagles of Carthage"?|Tunisia|Nigeria|Mali|Libya
+sports|1|Which national team is nicknamed "the Super Eagles"?|Nigeria|Ghana|Zambia|Algeria
+sports|1|Which French striker won the World Cup in 2018 at the age of 19?|Kylian Mbappe|Antoine Griezmann|Olivier Giroud|Karim Benzema
+sports|1|Which Egyptian footballer became a star at Liverpool?|Mohamed Salah|Mohamed Elneny|Ahmed Hegazi|Omar Marmoush
+
+# ===== v3 extra: easy logic =====
+math|0|Which number is bigger: 0.5 or 0.45?|0.5|0.45|They are equal|We cannot know
+math|0|What is the next even number after 98?|100|99|102|96
+math|0|You have 10 dates and you eat 3. How many dates are left?|7|6|8|13
+math|0|Which is longer: 1 metre or 90 centimetres?|1 metre|90 centimetres|They are the same|We cannot know
+math|0|How many days are there in two weeks?|14|12|10|15
+math|0|Which number is missing?  10, 20, 30, ?, 50|40|35|45|60
+math|0|What is half of 50?|25|20|30|15
+math|0|What comes next?  red, blue, red, blue, ?|Red|Blue|Green|Yellow
+math|0|A week has 7 days. How many days are there in 3 weeks?|21|14|24|28
+math|0|Lina has 2 brothers and 1 sister. How many children are in her family?|4|3|5|2
+math|0|Which number is the smallest?  12, 7, 21, 9|7|9|12|21
