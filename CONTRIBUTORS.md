@@ -7,11 +7,11 @@ Concept, design and first version of Volcano Rush, made together for the ESI sec
 | Member | GitHub |
 |---|---|
 | MOUHOUN Ali Younes | [@Alyounesmn](https://github.com/Alyounesmn) |
-| BACHI Adam | |
+| BACHI Adam | [@Adam-BACHI](https://github.com/Adam-BACHI) |
 | HAMAI Mehdi | [@Mehdi-h-m](https://github.com/Mehdi-h-m) |
 | DJOUIDER Mokhtar Anes | [@djouider](https://github.com/djouider) |
-| DJEDDOU Moncef | |
-| OUARET Ahmed Yacine | |
+| DJEDDOU Moncef | [@D-Moncef](https://github.com/D-Moncef) |
+| OUARET Ahmed Yacine | [@yacineouaret](https://github.com/yacineouaret) |
 
 Individual tasks were not recorded, so the work is credited to the whole team.
 
@@ -25,7 +25,3 @@ Project recovery, optimisation, online multiplayer, new side quests, extended qu
 - Narrator: Microsoft neural voice, generated with `edge-tts`
 - Project page fonts: Bangers and Rubik, SIL Open Font License ([docs/fonts](docs/fonts))
 - The game also uses third-party Unity packages, models, textures and sounds. They are not in this repository and belong to their authors.
-
-## Adding a GitHub profile
-
-Replace the empty cell of the member with `[@login](https://github.com/login)` in this file and in `README.md`. In `docs/index.html`, find the member in the list `id="team-list"` and wrap the name in `<a href="https://github.com/login">…</a>`.

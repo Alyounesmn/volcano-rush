@@ -6,7 +6,7 @@
 
 **A 3D multiplayer board game made with Unity. Roll the dice, answer the quiz, survive the side quests, and reach the crater before the island is lost.**
 
-[Project page](https://alyounesmn.github.io/volcano-rush/) &nbsp;|&nbsp; [Download for Windows](https://github.com/Alyounesmn/volcano-rush/releases/latest) &nbsp;|&nbsp; [Technical notes](docs/ENGINEERING.md) &nbsp;|&nbsp; [Credits](CONTRIBUTORS.md)
+[Project page](https://alyounesmn.github.io/volcano-rush/) &nbsp;|&nbsp; [Download for Windows](https://github.com/Alyounesmn/volcano-rush/releases/latest) &nbsp;|&nbsp; [Technical notes](docs/ENGINEERING.md) &nbsp;|&nbsp; [Tests](docs/TESTS.md) &nbsp;|&nbsp; [Credits](CONTRIBUTORS.md)
 
 ![Unity 6000.0.38f1](https://img.shields.io/badge/Unity-6000.0.38f1-4A100B)
 ![C#](https://img.shields.io/badge/C%23-game%20and%20tools-F2541B)
@@ -53,6 +53,19 @@ Landing on a quiz tile opens three questions in the tile's domain: **general kno
 - Harder questions give more time (20, 25 or 30 s) and more points (10, 20 or 30), plus a speed bonus.
 - Fewer than two right answers out of three costs a heart.
 - A question does not come back until every question of its level has been asked.
+
+## Online rooms and chat
+
+One player creates a room and shares its code, and up to three others join. Everybody can talk, in the lobby and during the match.
+
+| | |
+|---|---|
+| ![Online lobby: room code, three players, hero and mode choice, and the chat on the right](docs/images/chat-lobby.jpg) | ![Room chat open at the bottom left while the Werewolf reaches a bridge](docs/images/chat-panel.jpg) |
+| **Lobby**: room code, heroes, mode and chat | **In play**: **T** opens the chat, **Enter** sends, **Escape** closes |
+| ![A new message shown above the chat button, with three unread messages](docs/images/chat-preview.jpg) | ![A spectator watches another player's quiz with the chat still open](docs/images/chat-quiz-spectator.jpg) |
+| **Chat closed**: new messages appear for 7 seconds, with an unread counter | **Watching a quiz**: spectators see the question live and keep chatting |
+
+These captures come from an automated match with four copies of the game on one PC, connected through the public Cloudflare relay. The players are bots and their messages are scripted. [Test results](docs/TESTS.md).
 
 ## Side quests
 
@@ -146,11 +159,11 @@ The team imagined Volcano Rush and built its first version together for the ESI 
 | Event Horizon | GitHub |
 |---|---|
 | MOUHOUN Ali Younes | [@Alyounesmn](https://github.com/Alyounesmn) |
-| BACHI Adam | |
+| BACHI Adam | [@Adam-BACHI](https://github.com/Adam-BACHI) |
 | HAMAI Mehdi | [@Mehdi-h-m](https://github.com/Mehdi-h-m) |
 | DJOUIDER Mokhtar Anes | [@djouider](https://github.com/djouider) |
-| DJEDDOU Moncef | |
-| OUARET Ahmed Yacine | |
+| DJEDDOU Moncef | [@D-Moncef](https://github.com/D-Moncef) |
+| OUARET Ahmed Yacine | [@yacineouaret](https://github.com/yacineouaret) |
 
 Individual tasks were not recorded, so this chapter is credited to the whole team.
 

@@ -132,8 +132,10 @@ Dans les logs : `NetGame: turn N end ok: …` doit être identique sur tous les 
 | Fin de partie par le timer (Rush, Nightmare) | Volcan et défaite sur les 2 PC au même tour, retour au menu |
 | Quiz vu par un spectateur | Même question, réponse choisie et correction affichées en direct |
 | Mode local (4 joueurs, bot, 6 side quests) | Inchangé, 0 exception |
+| **v4.2** : relais, 22 tests de protocole (chat et version comprises) | 22/22 sur Node.js et sur le serveur Cloudflare déployé |
+| **v4.2** : 4 joueurs avec chat, via Internet (4 instances sur un PC) | 8 tours identiques, 0 désynchro, 0 exception ([détails](TESTS.md)) |
 
-Deux PC physiques différents : testé à la main depuis, tout fonctionne. Le test « Internet » du tableau fait passer deux instances du même PC par le serveur Cloudflare, en WSS sur Internet. C'est le même chemin réseau que pour deux PC distants.
+Deux PC physiques différents (avant la v4.2) : testé à la main depuis, tout fonctionne. Le test « Internet » du tableau fait passer deux instances du même PC par le serveur Cloudflare, en WSS sur Internet. C'est le même chemin réseau que pour deux PC distants.
 Victoire (arrivée au sommet) : elle utilise le même mécanisme que la défaite (état `win` vérifié à chaque fin de tour). Elle n'a pas été atteinte pendant les tests automatiques (une partie complète dure plus de 30 min), mais une partie complète gagnée en ligne a été jouée à la main depuis : tout fonctionne.
 
 ## 6. Limites
