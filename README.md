@@ -100,7 +100,7 @@ Both are played in real time on the game's own map, with the heroes of the curre
 **Online play is a deterministic action stream.** Every PC runs the whole game. Only the active player's inputs are sent, a small relay numbers them, and all PCs apply them in the same order with the same random seed. State is compared after each turn. This gives reconnection, resume after a crash and host migration without rewriting the game's objects for a networking framework.
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Active player's PC] -- "dice, path, answers" --> R[Relay: orders and stores actions]
   R -- same ordered actions --> A
   R -- same ordered actions --> B[Other PCs]
