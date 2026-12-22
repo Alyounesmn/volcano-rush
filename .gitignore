@@ -31,3 +31,26 @@ Thumbs.db
 # Online relay server (Node / Cloudflare)
 Server/node_modules/
 Server/.wrangler/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+*.jks
+credentials*.json
+secrets*.json
+
+# Player data (profiles contain passwords) and local output
+Players.json
+*.log
+node_modules/
+.wrangler/
+.playwright-mcp/
+build_optimized/
+*.zip

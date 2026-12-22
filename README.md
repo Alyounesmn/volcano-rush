@@ -24,7 +24,10 @@ Four heroes race from the shores of an island to the top of its volcano. Each tu
 - **1,029 written questions** plus generated maths, with a difficulty that follows each player's Elo rating
 - **7 side quests**, a narrated 3D intro, and victory and defeat cinematics
 
-![Mode selection: three illustrated cards for the three game modes](docs/images/game-modes.jpg)
+| | |
+|---|---|
+| ![Main menu with the Volcano Rush logo over a waterfall](docs/images/main-menu.jpg) | ![Mode selection: three illustrated cards for the three game modes](docs/images/game-modes.jpg) |
+| ![The Witch climbing a rope bridge](docs/images/play-bridge.jpg) | ![The Jester on a tile by the harbour, the volcano smoking behind](docs/images/play-harbour.jpg) |
 
 The project began as a team game by **Event Horizon**, six students at ESI Algiers. **Ali Younes Mouhoun**, a member of that team, then continued it. [Who did what](#two-chapters) is explained below.
 
@@ -67,7 +70,7 @@ The seventh is the **cave**, where the player picks the left or the right passag
 
 | | |
 |---|---|
-| ![Bonus tile: a green card says the Knight's power is restored](docs/images/tile-bonus.jpg) | ![Trap tile: a red card says the Knight is dizzy and loses turns](docs/images/tile-trap.jpg) |
+| ![Bonus tile: the Witch gains a heart beside a windmill](docs/images/play-windmill.jpg) | ![Trap tile: a red card says the Knight is dizzy and loses turns](docs/images/tile-trap.jpg) |
 
 ## Heroes
 
