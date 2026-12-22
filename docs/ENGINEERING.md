@@ -67,9 +67,8 @@ Over 500 simulated matches, none of the 1,568 players with 8 stops or more had f
 | End of match: summit, no hearts, timer, exit | one cinematic, Elo changed once, back to the menu |
 | 4 players online (instances on one PC) | 19 identical turns, 0 desyncs |
 | 2 players through the Internet relay (one PC) | 0 desyncs |
-| 2 players on two separate PCs, played by hand | works, reported by Ali Younes Mouhoun |
-
-Not tested: a full match played by hand to an online victory.
+| Online on two separate PCs, played by hand | works, reported by Ali Younes Mouhoun |
+| Complete online match won at the summit, played by hand | works, reported by Ali Younes Mouhoun |
 
 ## Known limits
 

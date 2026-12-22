@@ -122,7 +122,7 @@ Dans les logs : `NetGame: turn N end ok: …` doit être identique sur tous les 
 | Mode local (4 joueurs, bot, 6 side quests) | Inchangé, 0 exception |
 
 Deux PC physiques différents : testé à la main depuis, tout fonctionne. Le test « Internet » du tableau fait passer deux instances du même PC par le serveur Cloudflare, en WSS sur Internet. C'est le même chemin réseau que pour deux PC distants.
-Victoire (arrivée au sommet) : elle utilise le même mécanisme que la défaite (état `win` vérifié à chaque fin de tour). Elle n'a pas été atteinte pendant les tests, car une partie complète dure plus de 30 min.
+Victoire (arrivée au sommet) : elle utilise le même mécanisme que la défaite (état `win` vérifié à chaque fin de tour). Elle n'a pas été atteinte pendant les tests automatiques (une partie complète dure plus de 30 min), mais une partie complète gagnée en ligne a été jouée à la main depuis : tout fonctionne.
 
 ## 6. Limites
 - Les mini-jeux (labyrinthe, potions, puzzle) se jouent sur le PC du joueur actif. Les autres voient le panneau du mini-jeu et le résultat (gagné ou perdu), mais pas chaque mouvement de souris.

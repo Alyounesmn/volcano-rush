@@ -171,7 +171,6 @@ This phase was developed with an AI coding assistant (Claude Code), directed and
 
 Not done yet:
 
-- [ ] A complete online match won at the summit
 - [ ] French menus
 - [ ] Text chat in online rooms
 - [ ] Fewer draw calls in wide views of the island (about 1,800 today)
