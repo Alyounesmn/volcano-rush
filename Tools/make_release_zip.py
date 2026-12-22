@@ -1,13 +1,14 @@
-r"""Volcano Rush - makes the release zip from build_optimized (v4.1).
-Usage (from C:\ESI\Volcano_Rush): python recovered/ExportedProject/Tools/make_release_zip.py build_optimized Volcano_Rush_v4.1_Windows.zip
+r"""Volcano Rush - makes the release zip from build_optimized (v4.2).
+Usage (from C:\ESI\Volcano_Rush): python recovered/ExportedProject/Tools/make_release_zip.py build_optimized Volcano_Rush_v4.2_Windows.zip
 The real Players.json (profiles with plain-text passwords) is NOT shipped: an empty one ({}) is added,
 because LogIn reads the file without checking it exists. Logs are skipped. A LISEZ-MOI.txt is added."""
 import os, sys, zipfile, time
 src, out = sys.argv[1], sys.argv[2]
-readme = """VOLCANO RUSH v4.1 (Windows)
+readme = """VOLCANO RUSH v4.2 (Windows)
 
 Lancer : double-clic sur Volcano.exe (dossier dezippe en entier).
 Jeu de plateau 3D : des, quiz par domaine, side quests, 4 heros, local (1 a 4 joueurs) ou en ligne (PLAY > Online, code de salle).
+En ligne : tous les joueurs doivent avoir la meme version du jeu. T = chat de la salle.
 Touches utiles : F10 = qualite graphique (Low a Ultra), Espace / Echap = passer une cinematique.
 L'intro est jouee au premier lancement ; bouton WATCH INTRO dans le menu pour la revoir.
 Profils : Players.json (vide au depart, cree par le jeu).

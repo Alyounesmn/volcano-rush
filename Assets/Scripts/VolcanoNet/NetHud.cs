@@ -11,6 +11,8 @@ public class NetHud : MonoBehaviour
 {
     GameObject blocker;
     bool confirmLeave;
+    public static bool Compact { get; private set; }   // a quiz or a mini-game is on screen
+    public static bool ConfirmingLeave;   // the chat panel makes room for the confirmation
     GUIStyle box, label, small, title, button, banner;
     Texture2D dark, darker, accent;
 
@@ -49,6 +51,8 @@ public class NetHud : MonoBehaviour
             quizOnScreen = FindAnyObjectByType<Quiz>() != null;   // quiz, side quest or special tile open
         }
         bool block = NetGame.Online && InGameScene && (!NetGame.IsController || confirmLeave);
+        block |= NetChat.PointerOver;   // a click on the chat must not reach the game behind it
+        ConfirmingLeave = confirmLeave;
         if (blocker != null && blocker.activeSelf != block) blocker.SetActive(block);
     }
 
@@ -96,6 +100,7 @@ public class NetHud : MonoBehaviour
         // Players panel (top right). During a quiz or a mini-game it shrinks to one line (it would hide the score).
         string point = NetGame.CurrentPoint;
         bool compact = quizOnScreen || point.StartsWith("quiz") || point.StartsWith("sidequest") || point == "cave";
+        Compact = compact;
         float h = lineH * (compact ? 1.6f : 2.3f + NetGame.Roster.Count);
         // Below the options gear of the game (top right corner).
         GUILayout.BeginArea(new Rect(Screen.width - w - 10f, Mathf.Max(80f, Screen.height * 0.11f), w, h), box);

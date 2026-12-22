@@ -175,7 +175,7 @@ public class Player : MonoBehaviour
 		}
 		if (isPlayerTurn)
 		{
-			if (Input.GetKeyDown(KeyCode.M))
+			if (Input.GetKeyDown(KeyCode.M) && !NetChat.Typing)
 			{
 				Camera.Switch_FreeLook_Camera();
 			}

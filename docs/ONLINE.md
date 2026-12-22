@@ -23,6 +23,14 @@ Pendant la partie :
 - un panneau en haut à droite indique le code de la salle, le ping et les joueurs. La couleur du point donne leur état : vert = connecté, jaune = en train de rattraper la partie, rouge = absent ;
 - le bouton **Leave online game** permet de quitter. Les autres continuent et les tours du joueur parti sont passés.
 
+### Chat de la salle (v4.2)
+- **Dans la salle d'attente** : panneau **Chat** à droite. Cliquer dans le champ, taper, **Entrée** pour envoyer.
+- **Pendant la partie** : bouton **Chat [T]** en bas à gauche (ou touche **T**). Les nouveaux messages s'affichent 7 s, et le bouton indique le nombre de messages non lus. **Échap** ferme le panneau. Il se replie tout seul quand ton quiz ou ton mini-jeu commence.
+- 200 caractères au maximum par message et 5 messages par 5 s. Un joueur qui arrive ou revient reçoit les 30 derniers messages.
+- Les messages ne sont ni enregistrés sur disque ni écrits dans les logs : ils disparaissent avec la salle.
+- Pendant la frappe, les raccourcis du jeu et des mini-jeux sont ignorés.
+- Le relais doit être à jour (`npx wrangler deploy`), sinon le jeu affiche « This server is too old for the chat ».
+
 ### Déconnexions
 | Situation | Ce qui se passe |
 |---|---|
@@ -97,6 +105,9 @@ Le pare-feu Windows doit autoriser Node.js sur le port 8787.
 - **Contrôle** : à la fin de chaque tour, le joueur actif envoie l'état de la partie (cœurs, Elo, case, recharge, victoire). Les autres comparent et corrigent si besoin ; le log affiche alors « DESYNC ».
 - **Fichiers du jeu modifiés** (ajouts protégés par `if (NetGame.Online)`, le mode local ne passe jamais par là) : `Game_logic`, `GameManager`, `Player`, `Dice`, `Junction_handler`, `Select_button`, `NormalQuizManager`, `AnswerData`, `Question`, `CaveScript`, `BuffTiles`, `DebuffTiles`, `PuzzleMiniGame`, `MazeMiniGame`, `PotionMiniGame`.
 
+- **Chat** (`NetChat.cs`, message `chat` de `room.js`) : il ne passe pas par les actions numérotées du jeu, donc il ne peut pas créer de désynchro. Le relais nettoie le texte et limite le débit.
+- **Version du contenu** : `NetSession.ContentVersion` (2 depuis la v4.2) est envoyée à la connexion. Le relais refuse un joueur qui n'a pas la même que la salle, car une banque de questions différente désynchroniserait la partie. Il faut l'augmenter de 1 à chaque changement des questions.
+
 ## 4. Tests automatiques
 Voir l'en-tête de `NetAutoStart.cs`. Exemple avec 2 fenêtres jouées par des bots :
 ```
@@ -104,6 +115,7 @@ node Server\server-node.js
 Volcano.exe -netserver ws://127.0.0.1:8787 -nethost TEST01 -netplayers 2 -netname Alice -netbot -netprofile a -logFile a.log
 Volcano.exe -batchmode -nographics -netserver ws://127.0.0.1:8787 -netjoin TEST01 -netname Bob -netchar Witch -netbot -netprofile b -logFile b.log
 ```
+Chat : ajouter `-netchat "salut"` (envoie un message dans la salle et deux en jeu, ouvre le panneau, écrit `NetChat:` dans le log).
 Dans les logs : `NetGame: turn N end ok: …` doit être identique sur tous les PC, et `desyncs=0`.
 
 
@@ -127,5 +139,5 @@ Victoire (arrivée au sommet) : elle utilise le même mécanisme que la défaite
 ## 6. Limites
 - Les mini-jeux (labyrinthe, potions, puzzle) se jouent sur le PC du joueur actif. Les autres voient le panneau du mini-jeu et le résultat (gagné ou perdu), mais pas chaque mouvement de souris.
 - Il faut la même version du jeu sur tous les PC. Le serveur refuse une version de protocole différente.
-- Le chat vocal ou texte n'est pas inclus.
+- Le chat vocal n'est pas inclus.
 - Sur le plan gratuit de Cloudflare, une salle disparaît quand tous les joueurs sont déconnectés depuis un moment : on ne peut pas reprendre une partie si tout le monde l'a quittée.

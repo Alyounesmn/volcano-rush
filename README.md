@@ -19,9 +19,9 @@
 
 Four heroes race from the shores of an island to the top of its volcano. Each turn you roll the dice, choose a path at the junctions, and face whatever the tile holds: a quiz, a bonus, a trap or a side quest. Lose all your hearts and the volcano erupts.
 
-- **1 to 4 players** on one PC, or **2 to 4 players online** with a room code
+- **1 to 4 players** on one PC, or **2 to 4 players online** with a room code and a text chat
 - **3 modes**: Classic, Rush (against the clock) and Nightmare (against the clock, without hero powers)
-- **1,029 written questions** plus generated maths, with a difficulty that follows each player's Elo rating
+- **1,700 written questions** plus generated maths, with a difficulty that follows each player's Elo rating
 - **7 side quests**, a narrated 3D intro, and victory and defeat cinematics
 
 | | |
@@ -128,9 +128,9 @@ docs/                             project page, images, technical notes
 
 ## Play it
 
-1. Download `Volcano_Rush_v4.1_Windows.zip` (602 MB) from the [latest release](https://github.com/Alyounesmn/volcano-rush/releases/latest) and unzip it.
+1. Download `Volcano_Rush_v4.2_Windows.zip` (602 MB) from the [latest release](https://github.com/Alyounesmn/volcano-rush/releases/latest) and unzip it.
 2. Run `Volcano.exe`. Windows may warn about an unknown publisher: choose **More info**, then **Run anyway**.
-3. Choose **Play**, then Local or Online. Online, one player creates a room and shares its code. No setup is needed.
+3. Choose **Play**, then Local or Online. Online, one player creates a room and shares its code. No setup is needed, but every player must have the same game version. Press **T** to chat.
 
 **F10** changes the graphics quality. [docs/ONLINE.md](docs/ONLINE.md) covers online play and hosting your own relay (in French).
 
@@ -158,9 +158,9 @@ Individual tasks were not recorded, so this chapter is credited to the whole tea
 
 Starting from the team's final build, this phase recovered the Unity project, repaired it and extended it:
 
-- **Online multiplayer** and its relay server
+- **Online multiplayer** with a room chat, and its relay server
 - **Performance**: 3.7 GB down to 1.1 GB, four quality levels
-- **Quiz**: from 225 to 1,029 questions, adaptive difficulty, Elo saved to profiles, responsive layout
+- **Quiz**: from 225 to 1,700 questions, adaptive difficulty, Elo saved to profiles, responsive layout
 - **Side quests**: three new ones, repairs to the maze, puzzle and cave, fair distribution between players
 - **Presentation**: 3D intro, victory and defeat cinematics, narrator, refined heroes, effect cards
 - **Reliability**: crash and blocking bugs fixed, automated tests, release packaging
@@ -172,7 +172,6 @@ This phase was developed with an AI coding assistant (Claude Code), directed and
 Not done yet:
 
 - [ ] French menus
-- [ ] Text chat in online rooms
 - [ ] Fewer draw calls in wide views of the island (about 1,800 today)
 
 ## Rights

@@ -7,6 +7,7 @@
 //   -netbot                          this computer plays its own turns automatically
 //   -netprofile tag                  separate saved session for several windows on one PC
 //   -netshot C:/dir/prefix           screenshot every 20 s during the game
+//   -netchat "hello"                 chat test: sends this text in the lobby and in the game, logs the chat, opens the panel
 //   -testtimer 90                    Rush / Nightmare timer of 90 s (end of game test)
 using System;
 using System.Collections;
@@ -55,6 +56,7 @@ public class NetAutoStart : MonoBehaviour
         }
         NetSession s = NetSession.Ensure();
         string server = NetSession.ConfiguredServer();
+        if (Arg("-netchat") != null) StartCoroutine(ChatTest(s, Arg("-netchat")));
         s.MyName = Arg("-netname") ?? "Bot" + UnityEngine.Random.Range(10, 99);
         s.MyChar = Arg("-netchar") ?? "Knight";
         s.MyElo = 1000;
@@ -77,6 +79,7 @@ public class NetAutoStart : MonoBehaviour
                 if (!lobbyShot && menuShot != null && !Application.isBatchMode && s.phase == NetSession.Phase.Lobby && s.Members.Count >= Mathf.Max(2, wanted - 1))
                 {
                     lobbyShot = true;
+                    yield return new WaitForSecondsRealtime(2f);   // time for the first chat messages
                     ScreenCapture.CaptureScreenshot(menuShot + "_lobby.png");
                 }
                 if (Time.realtimeSinceStartup - t0 > 180f) { Debug.LogError("NetAuto: players did not come"); yield break; }
@@ -102,6 +105,20 @@ public class NetAutoStart : MonoBehaviour
             Debug.Log("NetAuto: joined room " + s.Code);
         }
         StartCoroutine(Report());
+    }
+
+    // One message in the lobby and two in the game. The panel is closed at first (preview), then open.
+    IEnumerator ChatTest(NetSession s, string text)
+    {
+        NetChat.LogMessages = true;
+        while (s.phase != NetSession.Phase.Lobby) yield return null;
+        s.SendChat(text + " (lobby)");
+        while (!NetGame.Online || SceneManager.GetActiveScene().name != "Game Scene") yield return null;
+        yield return new WaitForSecondsRealtime(8f);
+        s.SendChat(text + " (game 1) <color=red><size=90>tag</size></color>");
+        yield return new WaitForSecondsRealtime(12f);
+        NetChat.Open = true;
+        s.SendChat(text + " (game 2)");
     }
 
     IEnumerator Report()

@@ -13,6 +13,10 @@ public class NetSession : MonoBehaviour
 {
     public static NetSession I;
 
+    // Add 1 whenever the question bank (or anything picked by the shared random numbers) changes:
+    // the relay refuses a player whose content is not the one of the room. 1 = v4.1 and older, 2 = v4.2.
+    const int ContentVersion = 2;
+
     public enum Phase { Offline, Connecting, Lobby, InGame }
 
     public Phase phase = Phase.Offline;
@@ -75,6 +79,7 @@ public class NetSession : MonoBehaviour
             DontDestroyOnLoad(go);
             I = go.AddComponent<NetSession>();
             go.AddComponent<NetHud>();
+            go.AddComponent<NetChat>();
         }
         return I;
     }
@@ -160,6 +165,7 @@ public class NetSession : MonoBehaviour
         HostId = 0;
         Started = false;
         Members.Clear();
+        NetChat.Clear();
         Error = "";
         leaving = false;
         phase = Phase.Connecting;
@@ -208,6 +214,12 @@ public class NetSession : MonoBehaviour
     public void SendAct(JObject d)
     {
         Send(new JObject { ["t"] = "act", ["d"] = d });
+    }
+
+    // Chat of the room. It does not go through the game actions, so it cannot desync a game.
+    public void SendChat(string text)
+    {
+        Send(new JObject { ["t"] = "chat", ["text"] = text });
     }
 
     // Leaves the room (lobby or game). The saved session is forgotten: this is a real exit.
@@ -277,7 +289,7 @@ public class NetSession : MonoBehaviour
                 Send(new JObject
                 {
                     ["t"] = "hello", ["v"] = 1, ["name"] = MyName, ["char"] = MyChar, ["elo"] = MyElo,
-                    ["token"] = Token, ["lastSeq"] = LastSeq,
+                    ["token"] = Token, ["lastSeq"] = LastSeq, ["content"] = ContentVersion,
                 });
             }
             int n = 0;
@@ -387,6 +399,12 @@ public class NetSession : MonoBehaviour
                 if (phase == Phase.InGame) NetGame.Enqueue(new NetAct { seq = seq, from = (int)m["from"], d = (JObject)m["d"] });
                 break;
             }
+        case "chat":
+            NetChat.Receive(m, true);
+            break;
+        case "chatlog":
+            foreach (JObject line in (JArray)m["items"]) NetChat.Receive(line, false);
+            break;
         case "pong":
             PingMs = Environment.TickCount - (int)m["time"];
             break;
@@ -425,6 +443,8 @@ public class NetSession : MonoBehaviour
         {
         case "char_taken": return "This character is already taken";
         case "need_two": return "At least 2 players are needed";
+        case "chat_fast": return "Chat: not so fast!";
+        case "unknown_type": return "This server is too old for the chat";
         default: return "Server: " + code;
         }
     }

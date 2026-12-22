@@ -262,7 +262,7 @@ public abstract class RuntimeSideQuest : Quiz
 	// Keyboard or click: true when the player pressed "go" this frame.
 	protected static bool PressedGo()
 	{
-		return Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter);
+		return !NetChat.Typing && (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter));
 	}
 }
 
@@ -462,7 +462,7 @@ public class RuneMemoryQuest : RuntimeSideQuest
 					t += Time.deltaTime;
 					for (int k = 0; k < 4; k++)
 					{
-						if (Input.GetKeyDown(KeyCode.Alpha1 + k) || Input.GetKeyDown(KeyCode.Keypad1 + k))
+						if (!NetChat.Typing && (Input.GetKeyDown(KeyCode.Alpha1 + k) || Input.GetKeyDown(KeyCode.Keypad1 + k)))
 						{
 							clicked = k;
 						}
@@ -629,7 +629,7 @@ public class LightningQuizQuest : RuntimeSideQuest
 				fill.rectTransform.anchorMax = new Vector2(1f - t / 8f, 1f);
 				for (int k = 0; k < 4; k++)
 				{
-					if ((Input.GetKeyDown(KeyCode.Alpha1 + k) || Input.GetKeyDown(KeyCode.Keypad1 + k)) && k < order.Length)
+					if (!NetChat.Typing && (Input.GetKeyDown(KeyCode.Alpha1 + k) || Input.GetKeyDown(KeyCode.Keypad1 + k)) && k < order.Length)
 					{
 						chosen = k;
 					}

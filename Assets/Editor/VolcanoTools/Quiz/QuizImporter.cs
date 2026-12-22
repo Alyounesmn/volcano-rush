@@ -1,4 +1,4 @@
-// Volcano Rush - builds the Question assets from questions_v2.txt and questions_v3.txt (same folder).
+// Volcano Rush - builds the Question assets from questions_v2.txt, questions_v3.txt and questions_v4.txt (same folder).
 // Batch:  Unity.exe -batchmode -quit -projectPath <project> -executeMethod QuizImporter.Import
 // Output: Assets/Resources/questions/<category>/<category>_<level>_<nn>.asset
 // (the game loads them with Resources.LoadAll("Questions/<category>")).
@@ -9,7 +9,8 @@ using UnityEngine;
 
 public static class QuizImporter
 {
-    static readonly string[] Sources = { "Assets/Editor/VolcanoTools/Quiz/questions_v2.txt", "Assets/Editor/VolcanoTools/Quiz/questions_v3.txt" };
+    static readonly string[] Sources = { "Assets/Editor/VolcanoTools/Quiz/questions_v2.txt", "Assets/Editor/VolcanoTools/Quiz/questions_v3.txt",
+                                        "Assets/Editor/VolcanoTools/Quiz/questions_v4.txt" };
     const string OutRoot = "Assets/Resources/questions";
     static readonly int[] Difficulty = { 2, 5, 8 };   // easy, medium, hard -> Question._difficulty
 

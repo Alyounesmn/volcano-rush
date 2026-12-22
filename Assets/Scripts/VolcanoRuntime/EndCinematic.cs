@@ -177,7 +177,7 @@ public class EndCinematic : MonoBehaviour
 	{
 		if (!inResults && !skipping)
 		{
-			bool key = Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return);
+			bool key = !NetChat.Typing && (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return));
 			if (key || (skipAt > 0f && Time.time - t0 > skipAt))
 			{
 				Skip();

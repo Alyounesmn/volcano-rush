@@ -6,7 +6,8 @@
 //   * numbers every game action ("act") and sends it to every player, the sender included.
 //     All the games apply the actions in this order, so they stay identical;
 //   * keeps the list of actions, so a player who lost the connection (or restarted the game)
-//     can get the actions he missed and catch up.
+//     can get the actions he missed and catch up;
+//   * relays the chat of the room (short text, limited rate). The last messages are kept in memory only, with the room.
 //
 // A "connection" given to this class is any object with send(text), close(code, reason)
 // and a field "create" (true when the client asked to create the room).
@@ -17,6 +18,10 @@ export const CHARACTERS = ["Knight", "Witch", "Jester", "Werewolf"];
 export const CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; // no 0/O, 1/I/L: easy to read aloud
 const MAX_LOG = 50000;          // actions kept per game
 const MAX_MESSAGE = 16 * 1024;  // bytes
+const MAX_CHAT = 200;           // characters per chat message
+const CHAT_HISTORY = 30;        // chat messages kept for players who join or come back
+const CHAT_BURST = 5;           // at most 5 chat messages ...
+const CHAT_WINDOW = 5000;       // ... every 5 s for each player
 const SILENT_TIMEOUT = 25000;   // ms without any message -> the player is marked as disconnected
 
 export function randomCode(length = 6) {
@@ -39,6 +44,13 @@ function cleanName(name) {
   return name || "Player";
 }
 
+// One line of plain text: no control or invisible formatting characters, at most MAX_CHAT characters.
+function cleanChat(text) {
+  if (typeof text !== "string") return "";
+  text = text.replace(/\s/gu, " ").replace(/\p{C}/gu, "").replace(/ +/g, " ").trim();
+  return [...text].slice(0, MAX_CHAT).join("");   // by code point: never cuts an emoji in two
+}
+
 export class Room {
   constructor(code, now = () => Date.now()) {
     this.code = code;
@@ -47,11 +59,14 @@ export class Room {
     this.hostId = 0;
     this.started = false;
     this.seed = 0;
+    this.content = 1;      // game content (question bank...) of the room, set by its first player
     this.mode = 0;         // 0 Classic, 1 Rush, 2 Nightmare
     this.order = [];       // player ids in turn order (set at start)
     this.log = [];         // {seq, from, d}
     this.seq = 0;
     this.nextId = 1;
+    this.chatLog = [];     // {id, from, name, text}
+    this.chatId = 0;
     this.lastActivity = now();
   }
 
@@ -80,6 +95,7 @@ export class Room {
       case "start": return this.start(p);
       case "status": return this.setStatus(p, m.s);
       case "act": return this.act(p, m.d);
+      case "chat": return this.chat(p, m.text);
       case "leave": return this.leave(p);
       default: return this.error(conn, "unknown_type");
     }
@@ -116,6 +132,7 @@ export class Room {
       back.lastSeen = this.now();
       conn.player = back;
       this.welcome(conn, back);
+      this.sendChatLog(conn);
       this.replay(conn, Number.isInteger(m.lastSeq) ? m.lastSeq : 0);
       this.fixHost();
       this.broadcastRoom();
@@ -126,6 +143,11 @@ export class Room {
     if (!conn.create && this.players.length === 0) return this.fatal(conn, "notfound", "No room with this code.");
     if (this.started) return this.fatal(conn, "started", "The game of this room has already started.");
     if (this.players.length >= MAX_PLAYERS) return this.fatal(conn, "full", "The room is full (4 players).");
+
+    // Everybody must have the same questions, else the shared random numbers pick different ones.
+    const content = Number.isInteger(m.content) ? m.content : 1;   // v4.1 and older do not send it
+    if (this.players.length === 0) this.content = content;
+    else if (content !== this.content) return this.fatal(conn, "version", "The players of this room have another game version. Everybody needs the same one.");
 
     let name = cleanName(m.name);
     const base = name;
@@ -146,6 +168,7 @@ export class Room {
     this.players.sort((a, b) => a.slot - b.slot);
     this.fixHost();
     this.welcome(conn, p);
+    this.sendChatLog(conn);
     this.broadcastRoom();
   }
 
@@ -187,6 +210,20 @@ export class Room {
     this.log.push(entry);
     if (this.log.length > MAX_LOG) this.log.shift();
     this.broadcast(entry);
+  }
+
+  // Chat is separate from the game actions: it has no "seq" and can never desync a game.
+  chat(p, text) {
+    text = cleanChat(text);
+    if (!text) return;
+    const t = this.now();
+    p.chatTimes = (p.chatTimes || []).filter(x => t - x < CHAT_WINDOW);
+    if (p.chatTimes.length >= CHAT_BURST) return this.error(p.conn, "chat_fast");
+    p.chatTimes.push(t);
+    const entry = { id: ++this.chatId, from: p.id, name: p.name, text };
+    this.chatLog.push(entry);
+    if (this.chatLog.length > CHAT_HISTORY) this.chatLog.shift();
+    this.broadcast({ t: "chat", ...entry });
   }
 
   leave(p) {
@@ -238,6 +275,10 @@ export class Room {
   replay(conn, lastSeq) {
     if (!this.started) return;
     for (const e of this.log) if (e.seq > lastSeq) this.send(conn, e);
+  }
+
+  sendChatLog(conn) {
+    if (this.chatLog.length > 0) this.send(conn, { t: "chatlog", items: this.chatLog });
   }
 
   broadcastRoom() { this.broadcast(this.roomState()); }

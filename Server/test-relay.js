@@ -21,10 +21,10 @@ function client(path) {
   return c;
 }
 
-async function hello(path, name, char, token, lastSeq) {
+async function hello(path, name, char, token, lastSeq, content) {
   const c = client(path);
   await c.open;
-  c.send({ t: "hello", v: 1, name, char, elo: 1000, token, lastSeq });
+  c.send({ t: "hello", v: 1, name, char, elo: 1000, token, lastSeq, content });
   c.welcome = await c.wait(m => m.t === "welcome" || (m.t === "error" && m.fatal));
   return c;
 }
@@ -44,10 +44,31 @@ async function hello(path, name, char, token, lastSeq) {
   check(sameRoom && sameRoom.players.some(p => p.name === "alice 2"), "duplicate name renamed");
   same.send({ t: "leave" });
   await sleep(200);
+  const other = await hello("/room/" + code, "Newer", "Witch", undefined, undefined, 2);
+  check(other.welcome && other.welcome.code === "version", "player with another game content refused");
   const nf = await hello("/room/ZZZZZZ", "X", "Witch");
   check(nf.welcome && nf.welcome.code === "notfound", "unknown room refused");
   const dup = await hello("/create?code=" + code, "X", "Witch");
   check(dup.welcome && dup.welcome.code === "exists", "create on a used code refused");
+
+  // Chat in the lobby: everybody gets it (sender included), cleaned, and a newcomer gets the history.
+  b.send({ t: "chat", text: "  salut\n\u202e \u0007les amis 🌋 " });
+  const chatA = await a.wait(m => m.t === "chat"), chatB = await b.wait(m => m.t === "chat");
+  check(chatA && chatB && chatA.text === "salut les amis 🌋" && chatA.from === b.welcome.you && chatA.name === bob.name, "lobby chat relayed and cleaned (" + (chatA && chatA.text) + ")");
+  a.send({ t: "chat", text: "   " });
+  a.send({ t: "chat", text: { x: 1 } });
+  a.send({ t: "chat", text: "🌋".repeat(500) });
+  const long = await b.wait(m => m.t === "chat" && m.from === a.welcome.you);
+  check(long && [...long.text].length === 200 && long.id === chatA.id + 1, "empty chat ignored, long chat cut to 200 characters");
+  for (let i = 0; i < 8; i++) b.send({ t: "chat", text: "spam " + i });
+  await b.wait(m => m.t === "error" && m.code === "chat_fast");
+  await sleep(200);
+  check(a.msgs.filter(m => m.t === "chat" && m.from === b.welcome.you).length === 5 && b.msgs.some(m => m.code === "chat_fast") && !a.msgs.some(m => m.code === "chat_fast"), "chat limited to 5 messages per 5 s");
+  const visitor = await hello("/room/" + code, "Visitor", "Jester");
+  const hist = await visitor.wait(m => m.t === "chatlog");
+  check(hist && hist.items.length === 6 && hist.items[0].text === chatA.text, "chat history sent to a newcomer");
+  visitor.send({ t: "leave" });
+  await sleep(200);
 
   b.send({ t: "start" });
   await sleep(200);
@@ -73,12 +94,15 @@ async function hello(path, name, char, token, lastSeq) {
   check(!!absent, "disconnection seen by the others");
   a.send({ t: "act", d: { k: "z" } });
   await sleep(200);
+  a.send({ t: "chat", text: "Bob?" });
+  await sleep(200);
   // Bob comes back with his token and the last action he saw (seq 3): he gets 4..7 again.
   const b2 = await hello("/room/" + code, "Bob", "Witch", bobToken, 3);
   check(b2.welcome && b2.welcome.t === "welcome" && b2.welcome.started, "reconnection with token accepted");
   await sleep(300);
   const replay = b2.msgs.filter(m => m.t === "act").map(m => m.seq);
   check(replay.join() === "4,5,6,7", "missed actions replayed (" + replay.join() + ")");
+  check(b2.last("chatlog")?.items.at(-1).text === "Bob?", "chat missed during the disconnection received, no effect on the action numbers");
   const back = await a.wait(m => m.t === "room" && m.players.every(p => p.present));
   check(!!back, "player shown as connected again");
 

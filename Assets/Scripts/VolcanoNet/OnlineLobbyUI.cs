@@ -208,7 +208,11 @@ public class OnlineLobbyUI : MonoBehaviour
         GUI.color = Color.white;
         float w = Mathf.Min(Screen.width * 0.9f, Mathf.Max(560f, Screen.width * 0.42f));
         float h = Mathf.Min(Screen.height * 0.92f, screen == Screen_.Choice ? Screen.height * 0.5f : Screen.height * 0.88f);
-        GUILayout.BeginArea(new Rect((Screen.width - w) * 0.5f, (Screen.height - h) * 0.5f, w, h), panel);
+        // In a room, the chat is drawn on the right: both panels are centred together.
+        float chatW = screen == Screen_.Room ? Mathf.Min(Screen.width * 0.3f, Screen.width - w - 20f) : 0f;
+        float x = (Screen.width - w - chatW) * 0.5f, y = (Screen.height - h) * 0.5f;
+        NetChat.LobbyRect = screen == Screen_.Room ? new Rect(x + w + 8f, y, chatW - 8f, h) : Rect.zero;
+        GUILayout.BeginArea(new Rect(x, y, w, h), panel);
         switch (screen)
         {
         case Screen_.Choice: DrawChoice(); break;
